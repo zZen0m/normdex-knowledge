@@ -46,6 +46,12 @@ Eigener Backupcontainer mit PostgreSQL-Tools. Täglich PostgreSQL-Dump im Custom
 
 Die Sicherung ist derzeit lokal auf demselben VPS. Externe Sicherung ist noch offen. Bestehende Normdex-SharePoint-Zugangsdaten wurden nicht übernommen. Konfigurationssecrets und Einladungsklartexte müssen separat sicher verwahrt werden.
 
+### Bildspeicher: Initialisierung durch Backup verhindern
+
+Das Bildvolume muss im Backup-Service mit `volume.nocopy: true` eingebunden sein. Das PostgreSQL-Alpine-Image enthält bereits ein `/media`-Verzeichnis mit Root-Berechtigungen und Unterordnern. Ohne diese Option kann Docker diesen Inhalt beim ersten Backup-Start in das noch leere Nibble-Volume kopieren; die API mit UID 10001 kann dann keine Bilder speichern. Dies wurde beim ersten Rezeptimport erkannt und korrigiert.
+
+Für eine bereits betroffene Installation nach einer Sicherung: `docker exec --user 0 nibble-api-1 chown 10001:10001 /data/media`. Den Backup-Service mit der korrigierten Konfiguration neu erstellen. Die API unterscheidet nun ungültige Bilddateien (422) von Schreibfehlern im Bildspeicher (503). Regressionstests prüfen den Start des Backup-Containers vor der API an einem eigenen temporären Volume sowie erfolgreiche/ungültige Uploads und einen simulierten Speicherausfall. Mealie wurde dabei ausschließlich gelesen; die bestehenden Konten bleiben unverändert.
+
 ## Prüfung
 
 Getrenntes Compose-Projekt `nibble-test`, eigene Datenbank/Volumes und eigene Testkonten. API-Integration sowie vier Chromium-Browsertests für mobile und Desktopbreiten, zwei Sitzungen, Echtzeitliste, Rezeptanlage mit Foto, Planung, Zutatenprüfung, Portionsprüfung und Rückgängig bestanden. Dump in eine separate Testdatenbank wiederhergestellt; Bilder entpackt und byteweise mit Originalen verglichen. Abhängigkeiten geprüft, keine bekannten Schwachstellen zum Zeitpunkt der Abnahme. Physische Android-/iPhone-Geräte noch nicht geprüft.
