@@ -1,5 +1,7 @@
 # Google Ads: Setup-Anleitung (Erstinbetriebnahme)
 
+> Historische Erstinstallation. Der live geprüfte Stand und die Kampagnenänderungen vom 26.09.2026 stehen unter [[Google Ads - Überarbeitung 2026-09-26]]. Die Kampagne war bei dieser Prüfung aktiv mit 8 € Tagesbudget; die ursprüngliche Pausierung ist kein aktueller Status.
+
 Konkrete Klick-für-Klick-Schritte, um die fertige Kampagne aus [[Google Ads - Keywords und Anzeigen]] live zu schalten. Diese Anleitung ist manuell auszuführen (Google Ads Konto, Google Analytics Konto) — kann nicht per Code oder Agent ausgeführt werden.
 
 ## Voraussetzung: Code-Deployment (zuerst erledigen)

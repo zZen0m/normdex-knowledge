@@ -2,8 +2,8 @@
 
 **Thema-Nr.:** 2 aus [[00 Themenplan]]
 **Ursprünglicher Zieltermin laut Plan:** Di, 28.07.2026
-**Neuer Zieltermin:** Di, 04.08.2026 (um eine Woche verschoben, da Post 1 ebenfalls zeitverzögert lief)
-**Status:** Text und Grafik fertig, bereit zum Einplanen in LinkedIn
+**Tatsächliches Postingdatum:** Di, 04.08.2026
+**Status:** gepostet (verifiziert am 23.08.2026 über den LinkedIn-Seiten-Admin-Bereich, Beiträge Ihrer Seite)
 
 ## Posttext
 

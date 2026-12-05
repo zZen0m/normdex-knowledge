@@ -1,4 +1,6 @@
-AA # Google Ads: Keywords und Anzeigen
+# Google Ads: Keywords und Anzeigen
+
+> Aktueller Kontostand und Umsetzung vom 26.09.2026: [[Google Ads - Überarbeitung 2026-09-26]]. Die folgende Fassung dokumentiert den ursprünglichen Aufbau; maßgeblich für die aktuelle Konfiguration ist das Umsetzungsprotokoll.
 
 Diese Datei ist eine fertige, kleine Suchkampagne für den Start. Sie ist auf ein knappes Budget und eine enge Nische ausgelegt. Ziel ist, die wenigen Menschen mit echter Kaufabsicht abzufangen und sie in den Funnel zu lenken, also entweder direkt in die Testphase oder über den Lead-Magneten in den Newsletter.
 
@@ -32,7 +34,7 @@ Diese Begriffe halten Suchende fern, die nicht zur zahlenden Zielgruppe gehören
 
 kostenlos, gratis, excel, vorlage, definition, wikipedia, studium, ausbildung, lehrgang, job, jobs, gehalt, kurs, seminar, energieausweis, heizlast, kühllast, förderung, formel, beispiel pdf
 
-Hinweis: In der Lead-Magnet-Gruppe wirbst du bewusst mit einem kostenlosen Angebot. Das ist kein Widerspruch, weil die Negativ-Liste auf Kampagnenebene gilt und die Anzeigentexte dort gezielt das Gratis-Material betonen. Falls die Lead-Magnet-Gruppe zu wenig Reichweite bekommt, nimm dort kostenlos und gratis als Ausnahme wieder heraus.
+Korrektur vom 26.09.2026: Kampagnenweite Ausschlüsse gelten auch für die Lead-Magnet-Gruppe. Eine Ausnahme innerhalb dieser Gruppe ist nicht möglich. Widersprechende Ausschlüsse müssen von der Kampagnenebene entfernt und bei Bedarf gezielt auf andere Gruppen angewandt werden. Die pauschale Liste oben wird im Überarbeitungsentwurf präzisiert.
 
 ---
 
