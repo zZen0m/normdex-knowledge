@@ -40,6 +40,8 @@ Diese Datei ist die Übersicht. Detailinformationen stehen immer in der jeweilig
 
 | ID   | Todo                                             | Bereich                                       | Status      |
 | ---- | ------------------------------------------------ | --------------------------------------------- | ----------- |
+| T056 | [[T056-app-ux-gemeinsam-pruefen]] | App / UX-Review | offen |
+| T055 | [[T055-reichweite-planungsbueros-analysieren]] | Landingpage / Reichweite | offen |
 | T054 | [[T054-wirtschaftlichkeit-designsystem]]         | App / Wirtschaftlichkeitsberechnung / Frontend-Refactor | offen |
 | T053 | [[T053-wirtschaftlichkeit-bedienzustaende]]      | App / Wirtschaftlichkeitsberechnung / Eingabe | offen       |
 | T052 | [[T052-wirtschaftlichkeit-layout-skalierung]]    | App / Wirtschaftlichkeitsberechnung / Darstellung | offen   |
@@ -110,4 +112,4 @@ Die früheren Einzel-Todos `T003` bis `T011` wurden in [[T013-lizenzsystem-rollo
 
 ## Nächste freie ID
 
-`T052`
+`T057`
