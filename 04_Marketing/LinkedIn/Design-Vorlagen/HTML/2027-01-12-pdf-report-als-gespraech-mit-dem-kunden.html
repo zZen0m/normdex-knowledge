@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="assets/base.css">
+<style>
+  .card { top: 86px; padding: 24px 28px 20px; }
+  .doc-kicker { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .doc-title { font-size: 19px; font-weight: 800; margin: 4px 0 16px; }
+  .block { position: relative; border-radius: 12px; padding: 14px 16px; margin: 0 -4px; }
+  .block.hot { background: var(--pink-bg); box-shadow: inset 4px 0 0 var(--pink); }
+  .block-label { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--pink); margin-bottom: 6px; }
+  .reco { font-size: 18px; font-weight: 700; line-height: 1.35; }
+  .reco span { font-weight: 500; color: var(--teal-2); }
+  .params { display: grid; grid-template-columns: 1fr auto; row-gap: 7px; font-size: 15px; font-weight: 500; margin-top: 2px; }
+  .params .val { font-size: 15px; }
+  .gap { height: 10px; }
+  .chart { margin-top: 14px; padding: 12px 4px 0; border-top: 1px solid var(--soft); }
+  .chart-label { font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+  .ghost { height: 9px; border-radius: 5px; background: var(--soft); margin-top: 9px; }
+  .page-tag { position: absolute; right: 12px; top: 12px; }
+</style></head>
+<body>
+  <div class="left">
+    <div class="eyebrow">Prüffähiger Bericht</div>
+    <h1 style="font-size:48px">Empfehlung und Annahmen gehören auf <span class="hl">Seite&nbsp;1.</span></h1>
+  </div>
+
+  <div class="card">
+    <div class="doc-kicker">Wirtschaftlichkeitsberechnung · Seite 1</div>
+    <div class="doc-title">Wärmeversorgung Wohnanlage</div>
+
+    <div class="block hot">
+      <span class="tag page-tag">zuerst lesen</span>
+      <div class="block-label">Empfehlung</div>
+      <div class="reco">Wärmepumpe mit PV<br><span>niedrigste Jahreskosten, auch bei höheren Strompreisen</span></div>
+      <div class="gap"></div>
+      <div class="block-label">Annahmen</div>
+      <div class="params">
+        <span>Betrachtungszeitraum</span><span class="val">20 Jahre</span>
+        <span>Kalkulationszinssatz</span><span class="val">3,0 %</span>
+        <span>Preissteigerung Strom</span><span class="val">3,0 % p. a.</span>
+      </div>
+    </div>
+
+    <div class="chart">
+      <div class="chart-label">Kumulierter Kostenverlauf</div>
+      <svg viewBox="0 0 420 60" width="420" height="60" style="display:block">
+        <line x1="0" y1="58" x2="420" y2="58" stroke="#d3e6e6" stroke-width="1.5"/>
+        <line x1="0" y1="52" x2="420" y2="4" stroke="#a9cccc" stroke-width="3" stroke-linecap="round"/>
+        <line x1="0" y1="34" x2="420" y2="18" stroke="#003c3e" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="236" cy="25" r="5.5" fill="#ff2d58"/>
+      </svg>
+    </div>
+  </div>
+
+  <img class="logo" src="assets/logo.svg" alt="Normdex">
+</body></html>

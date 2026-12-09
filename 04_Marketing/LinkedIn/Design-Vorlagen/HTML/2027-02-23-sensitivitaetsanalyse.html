@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="assets/base.css">
+<style>
+  .card { top: 100px; }
+  table { width: 100%; border-collapse: collapse; font-size: 17px; }
+  th { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+       text-align: left; padding: 0 0 10px; }
+  th.r { text-align: right; }
+  td { height: 50px; border-top: 1px solid var(--soft); font-weight: 500; }
+  td.n { font-variant-numeric: tabular-nums; font-weight: 600; width: 150px; }
+  td.r { text-align: right; font-weight: 600; }
+  .ok { display: inline-flex; align-items: center; gap: 8px; }
+  .ok svg { width: 18px; height: 18px; stroke: var(--muted); fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  tr.base td { background: var(--soft); }
+  tr.base td:first-child { border-radius: 10px 0 0 10px; padding-left: 12px; }
+  tr.base td:last-child { border-radius: 0 10px 10px 0; padding-right: 12px; }
+  .base-chip { font-size: 11px; font-weight: 700; color: var(--teal); background: #fff; border: 1px solid var(--line);
+               border-radius: 999px; padding: 2px 8px; margin-left: 8px; letter-spacing: .03em; }
+  tr.flip td { background: var(--pink-bg); color: var(--pink); font-weight: 800; }
+  tr.flip td:first-child { border-radius: 10px 0 0 10px; padding-left: 12px; box-shadow: inset 4px 0 0 var(--pink); }
+  tr.flip td:last-child { border-radius: 0 10px 10px 0; padding-right: 12px; }
+  table td:first-child { padding-left: 12px; }
+  table td:last-child { padding-right: 12px; }
+  table th:first-child { padding-left: 12px; }
+  table th:last-child { padding-right: 12px; }
+</style></head>
+<body>
+  <div class="left">
+    <div class="eyebrow">Sensitivitätsanalyse</div>
+    <h1 style="font-size:44px">Erst bei <span class="hl">7 %</span> Strompreissteigerung kippt die Empfehlung.</h1>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title">Günstigste Variante je Szenario</div>
+      <div class="card-sub">Beispiel</div>
+    </div>
+    <table>
+      <tr><th>Strompreis p. a.</th><th class="r">Vorne liegt</th></tr>
+      <tr><td class="n">+1 %</td><td class="r"><span class="ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Wärmepumpe</span></td></tr>
+      <tr class="base"><td class="n">+3 %<span class="base-chip">Annahme</span></td><td class="r"><span class="ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Wärmepumpe</span></td></tr>
+      <tr><td class="n">+5 %</td><td class="r"><span class="ok"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Wärmepumpe</span></td></tr>
+      <tr class="flip"><td class="n">+7 %</td><td class="r">Pelletkessel<span class="tag">kippt</span></td></tr>
+    </table>
+  </div>
+
+  <img class="logo" src="assets/logo.svg" alt="Normdex">
+</body></html>

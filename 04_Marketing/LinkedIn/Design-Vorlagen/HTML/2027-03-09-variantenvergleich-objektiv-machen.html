@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="assets/base.css">
+<style>
+  .card { left: 600px; width: 508px; top: 104px; padding: 24px 24px 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th { font-size: 13px; font-weight: 700; color: var(--teal); text-align: center; padding: 0 4px 12px; line-height: 1.25; vertical-align: bottom; }
+  th:first-child { text-align: left; }
+  th small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); }
+  td { height: 48px; border-top: 1px solid var(--soft); font-weight: 500; text-align: center; }
+  td:first-child { text-align: left; padding-left: 10px; width: 150px; }
+  td:last-child { padding-right: 6px; }
+  .c svg { width: 18px; height: 18px; stroke: var(--muted); fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; vertical-align: middle; }
+  .same { font-variant-numeric: tabular-nums; font-weight: 600; }
+  tr.miss td { background: var(--pink-bg); }
+  tr.miss td:first-child { border-radius: 10px 0 0 10px; box-shadow: inset 4px 0 0 var(--pink); }
+  tr.miss td:last-child { border-radius: 0 10px 10px 0; }
+  tr.miss .tag { margin-left: 0; }
+</style></head>
+<body>
+  <div class="left" style="width:450px">
+    <div class="eyebrow">Variantenvergleich</div>
+    <h1>Gleiche Basis für alle drei. Bis auf <span class="hl">eine Zeile.</span></h1>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title">Gemeinsame Rahmenbedingungen</div>
+      <div class="card-sub">Beispiel</div>
+    </div>
+    <table>
+      <tr><th></th><th>Wärmepumpe<small>mit PV und Speicher</small></th><th>Pellet­kessel<small>&nbsp;</small></th><th>Fernwärme<small>&nbsp;</small></th></tr>
+      <tr><td>Zeitraum</td><td class="same">20 J.</td><td class="same">20 J.</td><td class="same">20 J.</td></tr>
+      <tr><td>Zinssatz</td><td class="same">3,0 %</td><td class="same">3,0 %</td><td class="same">3,0 %</td></tr>
+      <tr><td>Wärmebedarf</td><td class="same">180 MWh</td><td class="same">180 MWh</td><td class="same">180 MWh</td></tr>
+      <tr class="miss"><td>Umbau / Anschluss</td><td><span class="tag">fehlt</span></td>
+        <td class="c"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></td>
+        <td class="c"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></td></tr>
+    </table>
+  </div>
+
+  <img class="logo" src="assets/logo.svg" alt="Normdex">
+</body></html>

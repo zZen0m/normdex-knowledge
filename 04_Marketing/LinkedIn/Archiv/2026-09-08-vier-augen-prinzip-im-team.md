@@ -2,7 +2,8 @@
 
 **Thema-Nr.:** 4 aus [[00 Themenplan]]
 **Zieltermin laut Plan:** Di, 08.09.2026
-**Status:** Text und Grafik fertig, in LinkedIn für Di, 08.09.2026 eingeplant
+**Tatsächliches Postingdatum:** Di, 08.09.2026, 09:30 Uhr
+**Status:** gepostet (verifiziert am 09.12.2026 über die LinkedIn-API-Synchronisierung der Normdex-App)
 
 ## Posttext
 

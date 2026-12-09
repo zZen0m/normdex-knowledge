@@ -53,7 +53,17 @@ Ein Post darf nicht auf den ersten Blick als KI-generiert erkennbar sein. Das is
   - **Hell** (`normdex_linkedin_banner_hell_1200x627.png`): Gradient `#fafafa` → `#e3f4f4` (identisch zu `--gradient-hero` aus [[Designsystem & Farben]]), Text/Icons in Dunkel-Teal `#003c3e`, gedämpfte Labels in `#4f8688`. Näher am Look von App und Landingpage, seit 2026-07-17 Standardwahl für die laufende Fachpost-Rotation.
   - Beide Varianten: pinker Randbalken `#ff2d58`, Schrift Inter (Bold für Headline, Medium für Labels), 10 px breiter Akzentbalken links.
   - Das ursprüngliche `normdex_linkedin_banner.png` (04_Marketing, 1128 x 191 px) ist das separate LinkedIn-Unternehmensseiten-Titelbild (Cover Photo), nicht die Vorlage für Post-Grafiken. Gleiche Farbwelt, andere Verwendung.
-- Fertige Beispielumsetzung mit Icons (Referenz für künftige Posts): [[2026-07-14-drei-verfahren-kurz-erklaert-banner.png]] im Ordner `Entwürfe/`.
+- Fertige Beispielumsetzung mit Icons (Referenz für künftige Posts): [[2026-07-14-drei-verfahren-kurz-erklaert-banner.png]] im Ordner `Archiv/`.
+
+### HTML-Vorlage (Standard ab Post 7, seit 09.12.2026)
+
+Die Grafiken ab Post 7 werden nicht mehr als Bild zusammengesetzt, sondern als HTML-Seite gebaut und als PNG gerendert. Grund: Die älteren Balken-Banner waren zu leer und zu schematisch, die Schrift (Arial) wirkte billig, und statt des Logos stand nur ein Schriftzug.
+
+- **Aufbau:** links eine Kleinzeile in Versalien (Thema oder Normbezug) und die Headline in Inter ExtraBold, ein Wort oder eine Zahl darin in Pink. Rechts eine weiße Inhaltskarte, die etwas Konkretes zeigt: einen Tabellenausschnitt, eine Szenario-Übersicht, eine Berichtsseite. Unten rechts das echte Normdex-Logo (horizontal).
+- **Headline:** keine Sprüche und keine Wortspiele ("Am Ende kommt noch eine Rechnung." wurde als KI-typisch verworfen). Die Headline beschreibt nüchtern, was in der Karte zu sehen ist, oder zeigt direkt darauf ("In vielen Rechnungen steht hier eine Null.").
+- **Zahlen in der Karte:** frei gewählte Beispielwerte, immer sichtbar als "Beispiel" oder "schematisch" gekennzeichnet. Wenn der Posttext ein Rechenbeispiel enthält, zeigt die Karte genau diese Zahlen.
+- **Dateien:** `Design-Vorlagen/HTML/`. Gemeinsame Gestaltung in `assets/base.css`, Schrift (Inter, aus dem App-Frontend), Logo (SVG) und Hintergrund in `assets/`. Je Post eine HTML-Datei mit demselben Namen wie die MD-Datei.
+- **Rendern:** in PowerShell im Ordner `Design-Vorlagen/HTML/` `python render.py <dateiname-ohne-endung>` ausführen. Das Skript rendert mit Microsoft Edge in doppelter Auflösung, verkleinert auf 1200 x 627 px und legt `<name>-banner.png` direkt in `Entwürfe/` ab.
 
 ## Ablagestruktur für Post-Dateien
 

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="assets/base.css">
+<style>
+  .card { top: 118px; }
+  table { width: 100%; border-collapse: collapse; font-size: 17px; }
+  th { font-size: 13px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+       text-align: right; padding: 0 0 10px; }
+  th:first-child { text-align: left; }
+  td { height: 50px; border-top: 1px solid var(--soft); font-weight: 500; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; width: 120px; }
+  td .small { display: block; font-size: 12px; font-weight: 500; color: var(--muted); }
+  tr.fast td.a { color: var(--teal); }
+  tr.win td { border-top: 2px solid var(--teal); font-weight: 800; }
+  tr.win td.b { color: var(--pink); font-size: 20px; font-weight: 800; }
+  .chip { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+          background: var(--soft); color: var(--muted); margin-left: 6px; }
+</style></head>
+<body>
+  <div class="left">
+    <div class="eyebrow">Kapitalwert vs. Amortisation</div>
+    <h1>A ist schneller bezahlt. B bringt <span class="hl">15.000 €</span> mehr.</h1>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title">Zwei Varianten im Vergleich</div>
+      <div class="card-sub">20 Jahre, 3 % · Beispiel</div>
+    </div>
+    <table>
+      <tr><th></th><th>Variante A</th><th>Variante B</th></tr>
+      <tr><td>Mehrinvestition</td><td class="n">30.000 €</td><td class="n">60.000 €</td></tr>
+      <tr><td>Einsparung pro Jahr</td><td class="n">6.000 €</td><td class="n">9.000 €</td></tr>
+      <tr class="fast"><td>Amortisation</td><td class="n a">5,0 Jahre<span class="chip" style="display:none"></span></td><td class="n">6,7 Jahre</td></tr>
+      <tr class="win"><td>Kapitalwert</td><td class="n">59.000 €</td><td class="n b">74.000 €</td></tr>
+    </table>
+  </div>
+
+  <img class="logo" src="assets/logo.svg" alt="Normdex">
+</body></html>
