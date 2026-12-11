@@ -6,26 +6,26 @@
 
 ## Posttext
 
-Variante A hat sich nach fünf Jahren bezahlt gemacht, Variante B erst nach knapp sieben. Über zwanzig Jahre bringt B trotzdem rund 15.000 Euro mehr.
+Obwohl sich Variante A schon nach fünf Jahren bezahlt gemacht hat und Variante B erst nach knapp sieben, bringt B über zwanzig Jahre rund 15.000 Euro mehr.
 
-Ein vereinfachtes Beispiel: A kostet 30.000 Euro mehr als die bestehende Anlage und spart 6.000 Euro im Jahr. B kostet 60.000 Euro mehr und spart 9.000 Euro im Jahr. Beide laufen zwanzig Jahre.
+Im bewusst einfach gehaltenen Beispiel kostet A 30.000 Euro mehr als die bestehende Anlage und spart 6.000 Euro im Jahr, während B 60.000 Euro mehr kostet und 9.000 Euro spart. Beide laufen zwanzig Jahre und Preissteigerungen lassen wir weg.
 
-Bei einem Kalkulationszinssatz von 3 Prozent liegt der Kapitalwert von A bei rund 59.000 Euro, der von B bei rund 74.000 Euro.
+Bei einem Kalkulationszinssatz von 3 % kommt A auf einen Kapitalwert von rund 59.000 Euro, B auf rund 74.000 Euro.
 
-Die Amortisationszeit misst, wie schnell das eingesetzte Geld zurückkommt. Was danach passiert, blendet sie aus. Genau dort holt B auf: Die höhere Einsparung läuft weiter, lange nachdem sich beide Varianten bezahlt gemacht haben.
+Die Amortisationszeit sagt dir nur, wie schnell das eingesetzte Geld zurückkommt, und zählt nicht mehr mit, was danach passiert. B holt aber genau in diesen späteren Jahren auf, weil die höhere Einsparung noch lange weiterläuft.
 
-Nutzlos ist die Amortisationszeit deshalb nicht. Wer knapp bei Liquidität ist oder das Gebäude in zehn Jahren verkaufen will, hat gute Gründe, auf sie zu schauen.
+Auch wenn die Amortisationszeit das nicht abbildet, gibt es gute Gründe, auf sie zu schauen, etwa wenn die Liquidität knapp ist oder das Gebäude in zehn Jahren verkauft werden soll. Dann sollte sie aber bewusst das Kriterium sein und nicht nur deshalb vorne stehen, weil sie die anschaulichste Zahl ist.
 
-Sie sollte dann aber bewusst als Kriterium gewählt sein. Nicht einfach deshalb, weil sie die anschaulichste Zahl im Bericht ist.
+Am besten stehen Kapitalwert und Amortisation im Bericht nebeneinander, damit man sofort sieht, wenn sie in verschiedene Richtungen zeigen.
 
-In eine belastbare Empfehlung gehören beide Kennzahlen nebeneinander, damit sichtbar wird, wann sie in unterschiedliche Richtungen zeigen.
-
-Der Praxisleitfaden zur ÖNORM M 7140 zeigt an einem Beispiel aus drei Varianten, wie Gesamtbarwert, Annuität und Amortisation zusammenspielen, kostenlos über unseren Newsletter: normdex.at/newsletter
+Wie Gesamtbarwert, Annuität und Amortisation bei drei Varianten zusammenspielen, zeigen wir im Praxisleitfaden zur ÖNORM M 7140. Du bekommst ihn kostenlos über unseren Newsletter unter normdex.at/newsletter
 
 #normdex #ÖNORM #Wirtschaftlichkeitsberechnung #Energieeffizienz #Energieberatung
 
 ## Hinweise zur Veröffentlichung
 
+- Posttext am 11.12.2026 nach [[Schreibstil]] überarbeitet (keine Doppelpunkte im Fließtext, % statt Prozent, Wir-Form im CTA, formelhafte Gegensätze und zuspitzende Einzeiler entfernt).
+- Posttext am 11.12.2026 nach der Satzbau-Regel in [[Schreibstil]] überarbeitet (zerhackte Satzpaare zu Satzgefügen verbunden, nachgeschobene Einzeiler aufgelöst).
 - Vertieft den Gedanken aus dem Orientierungspost vom 21.07. ("Eine kurze Amortisationszeit macht eine Anlage nicht automatisch zur wirtschaftlich besseren Wahl"), diesmal mit Rechenbeispiel statt bloßer Behauptung.
 - **Rechenbeispiel geprüft:** Rentenbarwertfaktor bei 3 % über 20 Jahre = 14,877. A: 6.000 × 14,877 − 30.000 = rund 59.300 €. B: 9.000 × 14,877 − 60.000 = rund 73.900 €. Differenz rund 14.600 €, im Text "rund 15.000 Euro".
 - Die Amortisationszeiten (5,0 und 6,7 Jahre) sind statisch, also ohne Abzinsung gerechnet. Dynamisch wären es rund 5,5 und 7,5 Jahre. Die Aussage bleibt gleich. Falls ein Fachpublikum über die Mischung stolpert, im Hook auf "nach rund fünfeinhalb Jahren / nach rund siebeneinhalb" umstellen.

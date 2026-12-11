@@ -6,31 +6,29 @@
 
 ## Posttext
 
-Die meisten Auftraggeber lesen keine Cashflow-Tabelle. Sie lesen die erste Seite und entscheiden dann, ob sie dem Rest vertrauen.
+Viele Auftraggeber lesen von einer Wirtschaftlichkeitsberechnung nur die erste Seite und entscheiden danach, ob sie der Cashflow-Tabelle dahinter trauen.
 
-Ein Bericht zur Wirtschaftlichkeitsberechnung hat deshalb zwei Leser. Der Prüfer will jeden Rechenweg sehen. Der Auftraggeber will verstehen, warum eine Variante empfohlen wird und was passiert, wenn die Annahmen nicht eintreffen.
+Ein solcher Bericht hat deshalb zwei Leser, nämlich jemanden, der jeden Rechenweg nachvollziehen will, und jemanden, der vor allem wissen möchte, welche Variante empfohlen wird, warum und was passiert, wenn die Annahmen nicht eintreffen.
 
-Für die zweite Gruppe helfen ein paar einfache Dinge.
+Für diese zweite Gruppe gehört die Empfehlung in zwei oder drei Sätzen ohne Fachbegriffe nach vorne, während der vollständige Rechenweg weiter hinten im Bericht bleibt. Gleich neben der Empfehlung sollten die Annahmen stehen, auf denen sie beruht, also Zinssatz, Betrachtungszeitraum und Preissteigerung, damit niemand sie erst im Anhang suchen muss.
 
-Die Empfehlung steht vorne, in zwei oder drei Sätzen und ohne Fachbegriffe. Die wichtigsten Annahmen, also Zinssatz, Betrachtungszeitraum und Preissteigerung, stehen gleich daneben und nicht erst im Anhang.
+Ein Diagramm mit dem kumulierten Kostenverlauf zeigt oft schneller als jede Tabelle, ab welchem Jahr sich die teurere Anschaffung auszahlt.
 
-Ein Diagramm mit dem kumulierten Kostenverlauf zeigt oft besser als jede Tabelle, ab wann sich eine teurere Anschaffung auszahlt.
+Große Beträge gehören vollständig ausgeschrieben, denn wenn in der Tabelle „1,2E+06“ steht, weil die Spalte zu schmal war, redet man im Termin über die Formatierung statt über die Empfehlung.
 
-Und Beträge im sechsstelligen Bereich gehören vollständig ausgeschrieben. Ein abgeschnittenes "1,2E+06" aus der Tabellenkalkulation kostet in einem Kundentermin mehr Vertrauen als jeder Rechenfehler.
-
-Der Rechenweg bleibt trotzdem vollständig im Bericht. Er muss nur nicht das Erste sein, was jemand sieht.
-
-Wie das konkret aussieht, zeigt unser Beispielbericht für eine Wohnanlage mit drei Varianten, ohne Anmeldung auf normdex.at
+Wie das bei uns aussieht, zeigt unser Beispielbericht für eine Wohnanlage mit drei Varianten, den du ohne Anmeldung auf normdex.at findest.
 
 #normdex #ÖNORM #Wirtschaftlichkeitsberechnung #Energieberatung #Planungsbüro
 
 ## Hinweise zur Veröffentlichung
 
+- Posttext am 11.12.2026 nach [[Schreibstil]] überarbeitet (keine Doppelpunkte im Fließtext, % statt Prozent, Wir-Form im CTA, formelhafte Gegensätze und zuspitzende Einzeiler entfernt).
+- Posttext am 11.12.2026 nach der Satzbau-Regel in [[Schreibstil]] überarbeitet (zerhackte Satzpaare zu Satzgefügen verbunden, nachgeschobene Einzeiler aufgelöst).
 - Zweiter Auflockerungspost laut Themenplan, erster Post nach der Weihnachtspause.
 - CTA diesmal Beispielbericht statt Newsletter (Abwechslung, beide CTAs sind laut Themenplan zulässig). Der Bericht liegt öffentlich ohne Anmeldung auf der Landingpage, siehe [[T051-beispielbericht-oeffentlich-downloadbar]].
 - Faktenbasis: Praxisleitfaden Punkt 8 "Dokumentiere das Ergebnis prüffähig" (Beträge vollständig und lesbar, Diagramme zum Kostenverlauf), [[Wirtschaftlichkeitsrechner]] (PDF-Bericht mit Resümee, Diagramm kumulierter Cashflow, ein-/ausblendbare Berichtsteile).
 - Keine Behauptung über eine Normdex-Funktion im Text. Wer den Beispielbericht öffnet, sieht die Umsetzung selbst.
-- Der Satz mit "1,2E+06" ist bewusst zugespitzt. Falls das zu flapsig wirkt, Alternative: "Ein Betrag, der in der Tabelle als 1,2E+06 erscheint, wirft im Kundentermin mehr Fragen auf als nötig."
+- Das Beispiel "1,2E+06" (zu schmale Spalte in der Tabellenkalkulation) ist bewusst konkret und alltäglich gewählt.
 - Link als Klartext ohne https://.
 
 ## Begleitgrafik

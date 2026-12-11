@@ -6,30 +6,30 @@
 
 ## Posttext
 
-Eine Berechnung mit 3 Prozent Strompreissteigerung pro Jahr sagt nichts darüber, was bei 5 Prozent passiert. Genau das wollen Auftraggeber aber meistens wissen.
+Eine Berechnung mit 3 % Strompreissteigerung pro Jahr sagt nichts darüber, was bei 5 % passiert, obwohl Auftraggeber genau das oft als Erstes fragen.
 
-Jede Wirtschaftlichkeitsberechnung steht auf Annahmen über die Zukunft. Wie sich Energiepreise und Zinsniveau entwickeln oder was die Anlage am Ende tatsächlich kostet, weiß beim Rechnen niemand sicher.
+Jede Wirtschaftlichkeitsberechnung beruht auf Annahmen über die nächsten zwanzig Jahre, wobei beim Rechnen niemand weiß, wie sich Energiepreise und Zinsen entwickeln oder was die Anlage am Ende wirklich kostet.
 
-Die Sensitivitätsanalyse dreht an genau diesen Stellschrauben, eine nach der anderen, und prüft, ob die Rangfolge der Varianten hält.
+In der Sensitivitätsanalyse veränderst du diese Annahmen eine nach der anderen und schaust, ob die Reihenfolge der Varianten gleich bleibt.
 
-Heraus kommt selten eine neue Zahl. Heraus kommt eine Aussage darüber, wie belastbar die Empfehlung ist.
+Bleibt die günstigste Variante auch bei zwei Prozentpunkten mehr oder weniger Preissteigerung vorne, kannst du die Empfehlung gut vertreten. Ändert sich die Reihenfolge schon bei einem Prozentpunkt, gehört das deutlich sichtbar in den Bericht.
 
-Bleibt die günstigste Variante auch bei zwei Prozentpunkten mehr oder weniger Preissteigerung vorne, ist das Ergebnis robust. Kippt die Reihenfolge schon bei einem Prozentpunkt, gehört das in den Bericht, und zwar gut sichtbar.
+Bei Banken und Fördergebern kommt das meist besser an als eine einzelne Zahl mit zwei Nachkommastellen, weil sie daran sehen, dass jemand die Unsicherheit mitgedacht hat.
 
-Das ist kein Eingeständnis von Unsicherheit. Es zeigt, dass jemand die Unsicherheit ernst genommen hat. Für Banken und Fördergeber ist das oft das stärkere Argument als eine einzelne, sehr genaue Zahl.
+Mit der Sensitivitätsanalyse prüfst du damit auch die Annahmen gemeinsam, über die wir in den letzten Monaten hier geschrieben haben, also Zinssatz, Förderungen, Restwert und Entsorgung.
 
-Zinssatz, Förderungen, Restwert, Entsorgung: In den letzten Monaten ging es hier um einzelne Annahmen. Die Sensitivitätsanalyse ist der Schritt, der sie gemeinsam auf die Probe stellt.
-
-Mehr zur Stabilitätsprüfung gibt es im Praxisleitfaden zur ÖNORM M 7140, kostenlos über unseren Newsletter: normdex.at/newsletter
+Wie du die Stabilität einer Empfehlung prüfst, beschreiben wir im Praxisleitfaden zur ÖNORM M 7140. Du bekommst ihn kostenlos über unseren Newsletter unter normdex.at/newsletter
 
 #normdex #ÖNORM #Wirtschaftlichkeitsberechnung #Energieberatung #Planungsbüro
 
 ## Hinweise zur Veröffentlichung
 
+- Posttext am 11.12.2026 nach [[Schreibstil]] überarbeitet (keine Doppelpunkte im Fließtext, % statt Prozent, Wir-Form im CTA, formelhafte Gegensätze und zuspitzende Einzeiler entfernt).
+- Posttext am 11.12.2026 nach der Satzbau-Regel in [[Schreibstil]] überarbeitet (zerhackte Satzpaare zu Satzgefügen verbunden, nachgeschobene Einzeiler aufgelöst).
 - Laut Themenplan der Post, der die vorher erklärten Einzelparameter zusammenbindet. Der vorletzte Absatz greift das ausdrücklich auf.
 - Faktenbasis: Praxisleitfaden Punkt 7 "Prüfe die Stabilität mit einer Sensitivitätsanalyse" (Energiepreisentwicklung, Kalkulationszinssatz, Investitionskosten variieren, Rangfolge prüfen, Kippen offen kommunizieren), [[Wirtschaftlichkeitsrechner]] (Sensitivität für Diskontierungssatz, Energiepreissteigerung, Investitionskosten).
 - Der Zinssatz-Post vom 25.08. hat die Sensitivitätsanalyse schon kurz angerissen. Dieser Post vertieft das, ohne den dortigen Zinssatz-Fokus zu wiederholen (Einstieg hier über den Strompreis).
-- Die Prozentwerte (3 und 5 Prozent, ein bis zwei Prozentpunkte) sind illustrativ, keine Empfehlung für konkrete Annahmen.
+- Die Prozentwerte (3 und 5 %, ein bis zwei Prozentpunkte) sind illustrativ, keine Empfehlung für konkrete Annahmen.
 - Link als Klartext ohne https://.
 
 ## Begleitgrafik

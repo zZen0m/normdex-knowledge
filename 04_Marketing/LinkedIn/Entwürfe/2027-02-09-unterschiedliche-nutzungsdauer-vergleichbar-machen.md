@@ -6,26 +6,26 @@
 
 ## Posttext
 
-Eine Anlage mit 15 Jahren Nutzungsdauer gegen eine mit 20. Wer einfach die Gesamtkosten über die jeweilige Lebensdauer vergleicht, vergleicht zwei verschiedene Zeiträume.
+Wenn eine Anlage 15 Jahre hält und die andere 20, vergleicht man zwei verschiedene Zeiträume, sobald man die Gesamtkosten jeweils über die eigene Lebensdauer rechnet.
 
-Die kürzer laufende Anlage sieht dann oft günstiger aus. Nicht weil sie es ist, sondern weil weniger Jahre in der Summe stecken.
+Die kürzer laufende Anlage sieht dabei oft günstiger aus, weil schlicht weniger Jahre in der Summe stecken.
 
-Ein fairer Vergleich rechnet deshalb alle Varianten über denselben Betrachtungszeitraum. Die Nutzungsdauer der einzelnen Anlage bestimmt nur, was innerhalb dieses Zeitraums passiert.
+Für einen fairen Vergleich rechnest du deshalb alle Varianten über denselben Betrachtungszeitraum und die Lebensdauer der einzelnen Anlage bestimmt dann nur noch, was innerhalb dieses Zeitraums passiert.
 
-Bei 20 Jahren Betrachtungszeitraum braucht die erste Anlage nach 15 Jahren eine Ersatzinvestition. Diese Ersatzanlage ist am Ende der Rechnung erst fünf Jahre alt und hätte noch zehn Jahre vor sich. Dafür gibt es einen Restwert, anteilig berechnet.
+Bei 20 Jahren Betrachtungszeitraum braucht die erste Anlage nach 15 Jahren eine Ersatzinvestition. Weil diese Ersatzanlage am Ende der Rechnung erst fünf Jahre alt ist und noch zehn Jahre vor sich hätte, setzt du für sie anteilig einen Restwert an.
 
-Erst mit beiden Posten stehen die Varianten auf derselben Zeitachse.
+Fehlt die Ersatzinvestition, verschwindet die kürzere Lebensdauer einfach aus der Rechnung. Fehlt der Restwert, bezahlt die Variante für zehn Anlagenjahre, die gar nicht mehr im Betrachtungszeitraum liegen.
 
-Fehlt die Ersatzinvestition, wird die kürzere Lebensdauer schlicht unterschlagen. Fehlt der Restwert, bezahlt die Variante für zehn Jahre Anlage, die in der Rechnung gar nicht mehr vorkommen.
+Beides passiert leicht, wenn jede Variante in einer eigenen Tabelle entsteht und erst am Ende alles nebeneinandergestellt wird.
 
-Beides passiert in der Praxis häufiger, als man denkt, vor allem wenn Varianten in getrennten Tabellen gerechnet und erst am Ende nebeneinandergestellt werden.
-
-Wie du Varianten von Anfang an auf gemeinsame Rahmenbedingungen stellst, steht im Praxisleitfaden zur ÖNORM M 7140, kostenlos über unseren Newsletter: normdex.at/newsletter
+Wie du die Rahmenbedingungen von Anfang an für alle Varianten gleich festlegst, beschreiben wir im Praxisleitfaden zur ÖNORM M 7140. Du bekommst ihn kostenlos über unseren Newsletter unter normdex.at/newsletter
 
 #normdex #ÖNORM #Wirtschaftlichkeitsberechnung #Energieberatung #Planungsbüro
 
 ## Hinweise zur Veröffentlichung
 
+- Posttext am 11.12.2026 nach [[Schreibstil]] überarbeitet (keine Doppelpunkte im Fließtext, % statt Prozent, Wir-Form im CTA, formelhafte Gegensätze und zuspitzende Einzeiler entfernt).
+- Posttext am 11.12.2026 nach der Satzbau-Regel in [[Schreibstil]] überarbeitet (zerhackte Satzpaare zu Satzgefügen verbunden, nachgeschobene Einzeiler aufgelöst).
 - Faktenbasis: Praxisleitfaden Punkt 3 (Betrachtungszeitraum passend zur Nutzungsdauer), Punkt 4 (Restwert anteilig) und Punkt 6 (gleicher Betrachtungszeitraum für alle Varianten), [[Wirtschaftlichkeitsrechner]] (Eingabefelder Lebensdauer, Restwert, Ersatzinvestition).
 - **Vor dem Posten prüfen:** Die Ersatzinvestition innerhalb des Betrachtungszeitraums ist aus der Rechnerlogik abgeleitet, nicht aus dem Praxisleitfaden. Der Text schreibt sie deshalb bewusst nicht der Norm zu ("Ein fairer Vergleich rechnet..."). Falls der Normtext das ausdrücklich so vorgibt, kann der dritte Absatz auf "Die ÖNORM M 7140 rechnet deshalb..." geschärft werden.
 - Rechenbeispiel Restwert: Ersatzanlage im Jahr 15 mit 15 Jahren Nutzungsdauer, am Ende von Jahr 20 fünf Jahre genutzt, zehn Jahre Restlaufzeit, also Restwert 10/15 der Ersatzinvestition (linear, schematisch).

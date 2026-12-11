@@ -6,24 +6,22 @@
 
 ## Posttext
 
-Bei der Fernwärme sind Anschlusskosten und Grundpreis eingerechnet, bei der Wärmepumpe fehlt der Tausch von zwei Heizkörpern im Altbauteil. Auf dem Papier ist der Vergleich dann eindeutig. Er stimmt nur nicht.
+Wenn bei der Fernwärme Anschlusskosten und Grundpreis eingerechnet sind, bei der Wärmepumpe aber der Tausch von zwei Heizkörpern im Altbauteil fehlt, sieht das Ergebnis zwar eindeutig aus, stimmt aber nicht.
 
-Ein Variantenvergleich ist so gut wie seine gemeinsame Basis. Er trägt nur, wenn alle Varianten unter denselben Bedingungen gerechnet werden.
+Ein Variantenvergleich ist nur so gut wie die gemeinsame Basis, auf der alle Varianten gerechnet werden, und die fängt bei den Rahmenparametern an, also gleicher Betrachtungszeitraum, gleicher Kalkulationszinssatz und derselbe Wärmebedarf, der gedeckt werden muss.
 
-Das betrifft zuerst die Rahmenparameter: derselbe Betrachtungszeitraum, derselbe Kalkulationszinssatz, derselbe Wärmebedarf, der gedeckt werden muss.
+Schwieriger sind die Systemgrenzen, also die Frage, was zu einer Variante gehört. Zählt der Stromspeicher zur Wärmepumpe oder ist er eine eigene Investition? Rechnest du Umbauten im Gebäude der Variante zu, die sie auslöst?
 
-Am häufigsten geht es aber bei den Systemgrenzen schief, also bei der Frage, was zu einer Variante gehört und was nicht. Gehört der Stromspeicher zur Wärmepumpe oder ist er eine eigene Investition? Werden Umbauten im Gebäude der Variante zugerechnet, die sie auslöst?
+Weil es darauf nicht immer nur eine richtige Antwort gibt, solltest du sie einmal festlegen, im Bericht dokumentieren und für jede Variante gleich anwenden, damit sich auch Systeme fair vergleichen lassen, die technisch wenig gemeinsam haben, etwa eine Wärmepumpe mit PV und Speicher, ein Pelletkessel und ein Fernwärmeanschluss.
 
-Darauf gibt es nicht immer nur eine richtige Antwort. Wichtig ist, dass sie einmal festgelegt, im Bericht dokumentiert und dann für jede Variante gleich angewendet wird.
-
-Dann lassen sich auch Systeme fair vergleichen, die technisch kaum etwas gemeinsam haben: eine Wärmepumpe mit PV und Speicher, ein Pelletkessel und ein Fernwärmeanschluss.
-
-Wie ein Vergleich aus drei Varianten auf gemeinsamer Basis aussieht, zeigt unser Beispielbericht, ohne Anmeldung auf normdex.at
+Unser Beispielbericht vergleicht genau so drei Varianten auf gemeinsamer Basis und du findest ihn ohne Anmeldung auf normdex.at
 
 #normdex #ÖNORM #Wirtschaftlichkeitsberechnung #Energieeffizienz #Planungsbüro
 
 ## Hinweise zur Veröffentlichung
 
+- Posttext am 11.12.2026 nach [[Schreibstil]] überarbeitet (keine Doppelpunkte im Fließtext, % statt Prozent, Wir-Form im CTA, formelhafte Gegensätze und zuspitzende Einzeiler entfernt).
+- Posttext am 11.12.2026 nach der Satzbau-Regel in [[Schreibstil]] überarbeitet (zerhackte Satzpaare zu Satzgefügen verbunden, nachgeschobene Einzeiler aufgelöst).
 - Abschluss der laufenden Rotation laut Themenplan. Danach braucht es neue Themen (siehe [[00 Themenplan]]).
 - Faktenbasis: Praxisleitfaden Punkt 6 "Halte die Varianten fair vergleichbar" (gleicher Betrachtungszeitraum, gleiche Systemgrenzen, gleiche Randbedingungen, einmal festlegen und auf jede Variante anwenden).
 - Den im Themenplan angedachten Vergleich "PV mit Speicher gegen Wärmepumpe gegen Fernwärme" leicht angepasst zu "Wärmepumpe mit PV und Speicher, Pelletkessel, Fernwärme", weil PV allein kein Wärmeerzeuger ist und sonst eine Variante mit anderer Aufgabe verglichen würde.
