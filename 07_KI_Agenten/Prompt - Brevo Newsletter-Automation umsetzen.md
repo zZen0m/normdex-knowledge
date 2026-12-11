@@ -51,7 +51,7 @@ Verwende als Basis das fertige HTML-Gerüst `04_Marketing\Newsletter\03 Master-T
 
 ## Schreibregeln (verbindlich)
 
-Du-Form, aber Wir-Form für Normdex (immer "wir", nie "ich"), direkte Umlaute (ä, ö, ü), keine Gedankenstriche oder Halbgeviertstriche als Satzzeichen (Punkt, Komma, Doppelpunkt oder Klammer stattdessen), Prozent immer als Zeichen **%** (Gutschein-Wert fett), sachlich und ohne übertriebene Werbesprache, kein Mitbewerber namentlich. Anrede immer mit Vorname. Signatur "Dein Normdex-Team". Verbindliche Details in [[01 Wording-Vorgaben]].
+Du-Form, aber Wir-Form für Normdex (immer "wir", nie "ich"), direkte Umlaute (ä, ö, ü), keine Gedankenstriche oder Halbgeviertstriche als Satzzeichen und keine Doppelpunkte im Fließtext (Punkt, Komma oder Klammer stattdessen), Prozent immer als Zeichen **%** (Gutschein-Wert fett), sachlich und ohne übertriebene Werbesprache, kein Mitbewerber namentlich. Anrede immer mit Vorname. Signatur "Dein Normdex-Team". Verbindliche Details in [[01 Wording-Vorgaben]].
 
 ## Platzhalter und Links
 

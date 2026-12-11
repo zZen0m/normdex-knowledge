@@ -161,14 +161,7 @@ Realistische Mengenlogik: Bei einer Trial-zu-zahlend-Quote von etwa 30 Prozent b
 
 ## Schreibregeln für alle Texte
 
-Gilt für Landingpage, Ads, Newsletter, LinkedIn und Fachbeiträge.
-
-- Durchgängig Du-Form (außer im direkten Support-Kontakt).
-- Direkte Umlaute (ä, ö, ü), keine Umschreibungen.
-- Keine Gedankenstriche oder Halbgeviertstriche als Satzzeichen. Stattdessen Punkt, Komma, Doppelpunkt oder Klammer.
-- Sachlich, klar, kompetent. Keine übertriebene Werbesprache.
-- Keine typischen Textbausteine, die nach Maschine klingen. Wortwiederholungen und immer gleiche Satzmuster vermeiden.
-- Kein Mitbewerber namentlich im öffentlichen Auftritt.
+Die verbindlichen Schreibregeln für Landingpage, Ads, Newsletter, LinkedIn und Fachbeiträge stehen zentral in [[Schreibstil]], inklusive eigener Profile je Kanal.
 
 ## Verwandte Dokumente
 

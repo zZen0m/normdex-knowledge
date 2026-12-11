@@ -1,37 +1,17 @@
 # Schreib- und Designvorgaben LinkedIn
 
-Gilt für alle Fachposts auf der Normdex-Unternehmensseite. Basis sind die [[Marketingplan 2026 - Erste Kunden|Schreibregeln aus dem Marketingplan]], hier um LinkedIn-spezifische Punkte ergänzt.
+Gilt für alle Fachposts auf der Normdex-Unternehmensseite. Schreibregeln, Ton und die Liste der verbotenen KI-Muster stehen zentral in [[Schreibstil]] (Grundregeln und Profil LinkedIn). Diese Datei ergänzt nur, was speziell für LinkedIn gilt.
 
-## Grundregeln (aus dem Marketingplan, unverändert)
-
-- Durchgängig Du-Form.
-- Direkte Umlaute (ä, ö, ü), keine Umschreibungen.
-- Keine Gedankenstriche oder Halbgeviertstriche. Stattdessen Punkt, Komma, Doppelpunkt oder Klammer.
-- Sachlich, klar, kompetent. Keine übertriebene Werbesprache.
-- Kein Mitbewerber namentlich (Pokorny, BVE, Urban-Energy bleiben intern).
-- Jeder Post endet mit einem Aufruf zum Newsletter oder zum Beispiel-Report.
-
-## Oberste Priorität: nicht nach KI klingen
+## Text
 
 Ein Post darf nicht auf den ersten Blick als KI-generiert erkennbar sein. Das ist wichtiger als Vollständigkeit oder Länge.
 
-**Verboten sind unter anderem:**
-
-- Einstiege wie "In der heutigen schnelllebigen Welt...", "Stell dir vor...", "Hast du dich jemals gefragt..."
-- Phrasen wie "Lass uns eintauchen", "Tauchen wir ein in...", "Es ist kein Geheimnis, dass...", "Fakt ist..."
-- Übertreibungen wie "Gamechanger", "revolutionär", "bahnbrechend", "auf einen Blick"
-- Künstliche Dreier-Aufzählungen ("schnell, einfach, effizient")
-- Zusammenfassende Floskeln am Ende wie "Zusammenfassend lässt sich sagen", "Fazit:"
-- Generische Kommentar-Aufforderungen ohne echten Inhalt ("Was denkst du? Schreib es in die Kommentare!") als reine Lückenfüller
-- Emoji-Aufzählungen mit immer denselben Symbolen (✅ 🚀 💡) als Strukturersatz
-- Wortwiederholungen und immer gleiche Satzmuster über mehrere Sätze hinweg
-
-**Stattdessen:**
-
+- Jeder Post endet mit einem Aufruf zum Newsletter oder zum Beispiel-Report.
+- Kein Mitbewerber namentlich (Pokorny, BVE, Urban-Energy bleiben intern).
+- Keine generischen Kommentar-Aufforderungen ohne echten Inhalt („Was denkst du? Schreib es in die Kommentare!").
+- Keine Emoji-Aufzählungen mit immer denselben Symbolen (✅ 🚀 💡) als Strukturersatz.
 - Mit einer konkreten Beobachtung, Zahl oder einem echten Fehler aus der Praxis einsteigen, nicht mit einer allgemeinen Aussage über die Branche.
-- Kurze, unterschiedlich lange Sätze. Nicht jeder Satz im selben Rhythmus.
-- Ein Gedanke pro Absatz, ruhig auch mal ein einzelner kurzer Satz als eigener Absatz.
-- Konkret bleiben: lieber ein Beispiel mit Zahlen als eine allgemeine Behauptung.
+- Ein Gedanke pro Absatz, ruhig auch mal ein einzelner kurzer Satz als eigener Absatz, solange er etwas Neues sagt.
 
 ## Formatierung
 
@@ -87,6 +67,7 @@ Gilt zusätzlich zu Text und Grafik, betrifft den Vorgang des Postens selbst. Ba
 
 ## Verwandte Dokumente
 
+- [[Schreibstil]]
 - [[00 Themenplan]]
 - [[Marketingplan 2026 - Erste Kunden]]
 - [[Key Messages & CTAs]]

@@ -105,7 +105,7 @@ Funnel-Logik: Die Trial verlangt die Karte und ist damit eine echte Hürde für 
 | LinkedIn-Markenkanal                                            | Fachposts unter der Marke, führen zu Newsletter oder Beispiel-Report   | Mittel    |
 | SEO und Content                                                 | Langfristige, kumulierende Wette auf Long-Tail-Fragen                  | Laufend   |
 
-Verbindliche Schreibregeln für alle öffentlichen Texte: Du-Form, direkte Umlaute, keine Gedankenstriche als Satzzeichen, sachlich statt werblich, kein Mitbewerber namentlich.
+Verbindliche Schreibregeln für alle öffentlichen Texte stehen in [[Schreibstil]] (Du-Form, direkte Umlaute, keine Gedankenstriche, sachlich statt werblich, kein Mitbewerber namentlich).
 
 ## 7. Ziele und Roadmap 2026
 

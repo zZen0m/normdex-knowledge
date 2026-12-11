@@ -23,11 +23,9 @@
 
 ## Sprache & Ansprache
 
-- **Anrede:** Durchgängig **Du**-Form (außer bei Beantwortung von Support-Tickets im Direktkontakt)
-- **Fehlermeldungen:** Klar und lösungsorientiert, nie technisches Kauderwelsch
-- **Erfolgsmeldungen:** Kurz und bestätigend (z. B. „Projekt wurde gespeichert.")
+Alle Schreibregeln (Anrede, Satzzeichen, Wortwahl) und die Profile für LinkedIn, Fachartikel, Landingpage, Newsletter, Support, App-Texte und Google Ads stehen zentral in [[Schreibstil]]. Kurz gefasst gilt Du-Form, im Support Sie-Form, und Normdex schreibt immer als „wir".
+
 - **E-Mails:** Professionelle HTML-E-Mails mit strukturiertem Layout und Normdex-Branding
-- **Umlaute:** Immer direkte Umlaute (ä, ö, ü) – keine Transkriptionen (ae, oe, ue)
 
 ---
 
@@ -59,3 +57,4 @@ Diese Abgrenzungen helfen beim Texten und bei Produktentscheidungen:
 ## Verwandte Dokumente
 
 - [[Designsystem & Farben]]
+- [[Schreibstil]]

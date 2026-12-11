@@ -1,21 +1,15 @@
 # Newsletter: Wording-Vorgaben
 
-Diese Datei legt verbindlich fest, wie Newsletter und automatisierte Marketing-Mails von Normdex sprachlich gestaltet werden. Sie gilt für alle Mails an die Newsletter-Liste sowie für die Mails der Nurture-Strecke. Sie ergänzt [[Brand Identity & Voice]] und [[Key Messages & CTAs]] um den E-Mail-spezifischen Teil.
+Diese Datei legt fest, was für Newsletter und automatisierte Marketing-Mails von Normdex zusätzlich gilt. Sie gilt für alle Mails an die Newsletter-Liste und für die Mails der Nurture-Strecke. Die allgemeinen Schreibregeln (Du-Form, Wir-Form, Satzzeichen, Umlaute, %-Zeichen, keine Mitbewerber, keine KI-Muster) stehen zentral in [[Schreibstil]], Botschaften und CTAs in [[Key Messages & CTAs]].
 
 ## Grundhaltung
 
-Sachlich, klar, kompetent. Wir schreiben für Fachleute (Energieberatung, Planungs- und Ingenieurbüros, Projektentwicklung, Sachverständige), die Grundkenntnisse in Betriebswirtschaft und Energietechnik haben. Wir liefern echten fachlichen Mehrwert, bevor wir das Produkt zeigen. Keine übertriebene Werbesprache, keine leeren Superlative.
+Wir liefern echten fachlichen Mehrwert, bevor wir das Produkt zeigen. Ein Gedanke pro Mail.
 
-## Ansprache und Schreibregeln
+## E-Mail-spezifische Regeln
 
-- Durchgängig Du-Form.
-- **Wir-Form für Normdex:** Normdex tritt immer als Team auf. Daher konsequent "wir" und "uns", niemals "ich" (also "wir schicken dir", nicht "ich schicke dir").
-- Direkte Umlaute (ä, ö, ü), niemals ae, oe, ue.
-- Prozentangaben immer als Zeichen **%** schreiben, nicht ausgeschrieben ("Prozent"). Den Gutschein-Wert im Fließtext fett setzen (**10 %**).
-- Keine Gedankenstriche oder Halbgeviertstriche als Satzzeichen. Stattdessen Punkt, Komma, Doppelpunkt oder Klammer.
-- Keine typischen Textbausteine, die nach Maschine klingen. Wortwiederholungen und immer gleiche Satzmuster vermeiden.
-- Kein Mitbewerber namentlich. Wir vergleichen nur die Kategorie (klassische Desktop-Software gegenüber moderner Web-Lösung), nie eine konkrete Firma.
-- Fachbegriffe korrekt verwenden, Zahlen und Ergebnisse exakt darstellen.
+- Den Gutschein-Wert im Fließtext fett setzen (**10 %**).
+- Keine Briefformeln wie „Ich hoffe, diese Nachricht erreicht dich gut".
 
 ## Verbindliche Signatur
 
@@ -44,7 +38,7 @@ Keine personengebundene Signatur in Marketing-Mails. Persönliche Namen bleiben 
 - Pro Mail genau ein primäres Ziel. CTA-Texte konsistent zu [[Key Messages & CTAs]].
 - Trial-Einstieg: Ziel `https://app.normdex.at/auth/register`.
 - Lead-Magnet und Beispielbericht entsprechend der jeweiligen Landeseite.
-- CTA als ganzer Satz oder klare Aufforderung, zum Beispiel "Testphase starten" oder "Beispielbericht ansehen".
+- CTA als ganzer Satz oder klare Aufforderung, z.B. "Testphase starten" oder "Beispielbericht ansehen".
 
 ## Trial und Gutschein, korrekt formulieren
 
@@ -69,5 +63,6 @@ Keine personengebundene Signatur in Marketing-Mails. Persönliche Namen bleiben 
 - [[02 Designvorgaben]]
 - [[03 Master-Template]]
 - [[Key Messages & CTAs]]
+- [[Schreibstil]]
 - [[Brand Identity & Voice]]
 - [[Marketingplan 2026 - Erste Kunden]]
