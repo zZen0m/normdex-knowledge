@@ -11,7 +11,7 @@ Ein Post darf nicht auf den ersten Blick als KI-generiert erkennbar sein. Das is
 - Keine generischen Kommentar-Aufforderungen ohne echten Inhalt („Was denkst du? Schreib es in die Kommentare!").
 - Keine Emoji-Aufzählungen mit immer denselben Symbolen (✅ 🚀 💡) als Strukturersatz.
 - Mit einer konkreten Beobachtung, Zahl oder einem echten Fehler aus der Praxis einsteigen, nicht mit einer allgemeinen Aussage über die Branche.
-- Ein Gedanke pro Absatz, ruhig auch mal ein einzelner kurzer Satz als eigener Absatz, solange er etwas Neues sagt.
+- Ein Gedanke pro Absatz. Innerhalb des Absatzes werden zusammenhängende Aussagen in einem Satz verbunden, nicht in kurze Einzelsätze zerhackt (siehe Satzbau in [[Schreibstil]]).
 
 ## Formatierung
 

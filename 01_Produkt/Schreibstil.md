@@ -17,6 +17,24 @@ Sachlich, klar, kompetent. Wir schreiben für Fachleute mit Grundkenntnissen in 
 - Leserinnen und Leser werden geduzt. Einzige Ausnahme ist der Kundensupport, dort siezen wir (siehe Profil Support).
 - Normdex tritt immer als Team auf und schreibt in der Wir-Form, nie „ich". Das gilt auch im Support.
 
+### Satzbau
+
+Gedanken, die zusammenhängen, stehen in einem Satz. Der logische Zusammenhang wird ausdrücklich genannt (obwohl, weil, da, denn, deshalb, sodass, wenn, damit) und nicht auf zwei kurze Sätze verteilt, bei denen das „trotzdem" oder „deshalb" erst im zweiten Satz nachkommt. Ein langer, gut verbundener Satz ist besser als drei kurze. Satzteile werden nicht zur Betonung nach vorne gezogen („Angesetzt werden sie anteilig"), sondern stehen in normaler Wortstellung.
+
+Vorher
+> Am Ende ihrer Nutzungsdauer kostet eine Anlage noch einmal Geld. In vielen Vergleichsrechnungen steht dafür trotzdem eine Null.
+
+Nachher
+> Obwohl eine Anlage am Ende ihrer Nutzungsdauer noch einmal Geld kostet, steht dafür in vielen Vergleichsrechnungen trotzdem eine Null.
+
+Vorher
+> Angesetzt werden sie anteilig, im Verhältnis der Nutzungsdauer innerhalb und außerhalb des Betrachtungszeitraums. Eine Pauschale irgendwo am Ende der Tabelle trifft das meist nicht.
+
+Nachher
+> Deshalb müssen sie anteilig, im Verhältnis der Nutzungsdauer innerhalb und außerhalb des Betrachtungszeitraums, angesetzt werden, denn eine Pauschale irgendwo am Ende der Tabelle trifft das meist nicht.
+
+Ausgenommen sind Google Ads und App-Texte, wo Zeichenlimits und Platz kurze Zeilen vorgeben, sowie Überschriften und Hero-Zeilen auf der Landingpage.
+
 ### Satzzeichen
 
 - Keine Gedankenstriche und keine Halbgeviertstriche als Satzzeichen. Stattdessen Punkt, Komma, Klammer oder ein neuer Satz.
@@ -51,7 +69,7 @@ Jedes Profil ergänzt die Grundregeln. Die Vorher/Nachher-Paare zeigen den gewü
 Fachposts auf der Normdex-Unternehmensseite für Energieberatung und Planungsbüros. Ziel ist fachliche Glaubwürdigkeit, nicht Reichweite um jeden Preis.
 
 - Einstieg mit einer konkreten Beobachtung, einer Zahl oder einem typischen Fehler aus der Praxis. Keine Frage-Floskel, keine Aussage über „die Branche".
-- Kurze Absätze mit ein bis zwei Sätzen, Satzlängen bewusst unterschiedlich. Ein einzelner kurzer Satz als Absatz ist in Ordnung, wenn er etwas Neues sagt, und nicht, wenn er nur das Gesagte zuspitzt.
+- Kurze Absätze mit ein bis zwei Sätzen für das Feed-Layout, die Sätze selbst dürfen und sollen aber verbunden und länger sein (siehe Satzbau). Keine Einzeiler, die das Gesagte nur zuspitzen.
 - Richtwert 800 bis 1500 Zeichen.
 - Schluss mit Aufruf zum Newsletter oder zum Beispielbericht, Link als Klartext ohne https:// (z.B. „normdex.at/newsletter").
 - Kanaldetails (Hashtags, Grafik, Ablage, Veröffentlichung) in [[01 Schreib- und Designvorgaben LinkedIn]].
@@ -64,7 +82,7 @@ Vorher
 Nachher
 > Eine Wärmepumpe, die nach zwanzig Jahren Betrachtungszeitraum noch weitere zehn Jahre laufen könnte, hat am Ende der Rechnung einen Wert, der nicht einfach verschwindet.
 >
-> Genau diesen Restwert schreibt die ÖNORM M 7140 als eigenen Rechenposten vor. Er wird anteilig ermittelt und mindert das Ergebnis der Variante.
+> Die ÖNORM M 7140 schreibt diesen Restwert deshalb als eigenen Rechenposten vor, der anteilig ermittelt wird und das Ergebnis der Variante mindert.
 >
 > Mehr dazu gibt es im Praxisleitfaden zur ÖNORM M 7140, kostenlos über unseren Newsletter unter normdex.at/newsletter
 
@@ -82,13 +100,13 @@ Vorher
 > Die Kapitalwertmethode spielt eine zentrale Rolle in der Wirtschaftlichkeitsberechnung und unterstreicht die Bedeutung einer fundierten Entscheidungsgrundlage. Darüber hinaus ermöglicht sie eine ganzheitliche Betrachtung, wodurch Planer, Berater und Investoren gleichermaßen profitieren.
 
 Nachher
-> Die Kapitalwertmethode zinst alle künftigen Zahlungen einer Variante auf den heutigen Zeitpunkt ab. Dadurch lassen sich Varianten vergleichen, deren Kosten zu ganz unterschiedlichen Zeitpunkten anfallen.
+> Weil die Kapitalwertmethode alle künftigen Zahlungen einer Variante auf den heutigen Zeitpunkt abzinst, lassen sich damit auch Varianten vergleichen, deren Kosten zu ganz unterschiedlichen Zeitpunkten anfallen.
 
 ### Landingpage
 
 Seiten unter normdex.at (Start, Funktionen, Preise, ÖNORM-Seite, Über uns). Besucher entscheiden in Sekunden, ob Normdex für sie passt.
 
-- Kurze Sätze, konkrete Aussagen, die sich belegen lassen (Validierung nach Abschnitt 10, PDF-Report, im Browser, 14 Tage kostenlos).
+- Überschriften und Hero-Zeilen knapp, Fließtext nach der Satzbau-Regel. Konkrete Aussagen, die sich belegen lassen (Validierung nach Abschnitt 10, PDF-Report, im Browser, 14 Tage kostenlos).
 - Botschaften, Trust-Signale und CTA-Texte kommen aus [[Key Messages & CTAs]] und werden nicht neu erfunden.
 - Keine Werbeadjektive („nahtlos", „innovativ", „zukunftssicher", „All-in-One").
 - Zahlen zu Preisen und Testphase genau so wie in [[Key Messages & CTAs]], nichts runden oder umdeuten.
@@ -115,7 +133,7 @@ Vorher
 Nachher
 > Hallo {{ contact.VORNAME }},
 >
-> in vielen Vergleichsrechnungen fehlt der Restwert am Ende der Betrachtungsperiode. Wir zeigen dir heute, wie du ihn anteilig ansetzt.
+> weil in vielen Vergleichsrechnungen der Restwert am Ende der Betrachtungsperiode fehlt, zeigen wir dir heute, wie du ihn anteilig ansetzt.
 
 ### Kundensupport
 

@@ -6,28 +6,27 @@
 
 ## Posttext
 
-Am Ende ihrer Nutzungsdauer kostet eine Anlage noch einmal Geld. In vielen Vergleichsrechnungen steht dafür trotzdem eine Null.
+Obwohl eine Anlage am Ende ihrer Nutzungsdauer noch einmal Geld kostet, steht dafür in vielen Vergleichsrechnungen trotzdem eine Null.
 
-Bei einer Wärmepumpe muss das Kältemittel fachgerecht abgesaugt werden. PV-Module werden demontiert und abtransportiert, ein Pelletkessel samt Fördertechnik ausgebaut. Das sind keine Kleinigkeiten, und sie fallen je nach Variante unterschiedlich hoch aus.
+Bei einer Wärmepumpe muss das Kältemittel fachgerecht abgesaugt werden, PV-Module müssen abgebaut und abtransportiert werden und beim Pelletkessel kommt die Fördertechnik mit raus. Wie viel das kostet, hängt stark von der Anlage ab und ist deshalb von Variante zu Variante verschieden.
 
-Die ÖNORM M 7140 führt Entsorgungskosten deshalb als eigene Berechnungsgröße. Sie sind das Gegenstück zum Restwert: Der Restwert mindert die Kosten einer Variante, die Entsorgung erhöht sie.
+Die ÖNORM M 7140 führt die Entsorgungskosten als eigenen Rechenposten, der in die andere Richtung wirkt als der Restwert, über den wir im Oktober geschrieben haben. Während der Restwert die Kosten einer Variante senkt, erhöht die Entsorgung sie.
 
-Auch hier gibt die Norm eine anteilige Regel vor, im Verhältnis der Nutzungsdauer innerhalb und außerhalb des Betrachtungszeitraums. Eine grobe Pauschale am Ende der Tabelle ersetzt das nicht.
+Wie beim Restwert müssen die Entsorgungskosten anteilig, im Verhältnis der Nutzungsdauer innerhalb und außerhalb des Betrachtungszeitraums, angesetzt werden, denn eine Pauschale irgendwo am Ende der Tabelle trifft das meist nicht.
 
-Wer die Entsorgung weglässt, rechnet nicht falsch im engeren Sinn. Die Rechnung ist aber unvollständig. Meistens fällt das erst auf, wenn jemand konkret nachfragt.
+Wenn die Entsorgung fehlt, ist die Rechnung unvollständig, was spätestens dann auffällt, wenn ein Fördergeber nachfragt. Liegen zwei Varianten knapp beieinander, kann dieser Posten sogar die Reihenfolge ändern.
 
-Liegen zwei Varianten nah beieinander, kann genau dieser Posten den Ausschlag geben.
-
-Die Checkliste im Praxisleitfaden zur ÖNORM M 7140 führt Restwert und Entsorgung als eigene Prüfpunkte, kostenlos über unseren Newsletter: normdex.at/newsletter
+In der Checkliste unseres Praxisleitfadens zur ÖNORM M 7140 sind Restwert und Entsorgung eigene Prüfpunkte. Den Leitfaden bekommst du kostenlos über unseren Newsletter unter normdex.at/newsletter
 
 #normdex #ÖNORM #Wirtschaftlichkeitsberechnung #Energieberatung #Planungsbüro
 
 ## Hinweise zur Veröffentlichung
 
+- Posttext am 11.12.2026 nach [[Schreibstil]] überarbeitet (keine Doppelpunkte im Fließtext, % statt Prozent, Wir-Form im CTA, formelhafte Gegensätze und zuspitzende Einzeiler entfernt). Am selben Tag ein zweites Mal überarbeitet nach der neuen Satzbau-Regel, zerhackte Satzpaare zu Satzgefügen verbunden und die umgestellte Betonung „Angesetzt werden sie" aufgelöst.
 - Wiedereinstieg nach gut zwei Monaten Pause, letzter Post vor der Weihnachtspause.
 - Faktenbasis: `Normdex_Praxisleitfaden_OENORM_M7140.pdf`, Punkt 4 "Setze Restwerte und Entsorgung anteilig an" und Checkliste (Prüfpunkt "Entsorgungskosten anteilig berücksichtigt"), [[Wirtschaftlichkeitsrechner]] (Entsorgungskosten anteilig berechnet).
 - Wie im Themenplan verlangt als Normanforderung gerahmt, nicht als Normdex-Funktion. Normdex kommt im Text nicht vor.
-- Bewusst dasselbe Muster wie der Restwert-Post (06.10.), aber mit dem Spiegel-Argument (Restwert mindert, Entsorgung erhöht), damit er nicht wie eine Wiederholung wirkt.
+- Bewusst dasselbe Muster wie der Restwert-Post (06.10.), aber mit dem Spiegel-Argument (Restwert mindert, Entsorgung erhöht). Der Text verweist ausdrücklich auf den Oktober-Post.
 - Die Beispiele (Kältemittel, PV-Demontage, Pelletkessel) sind bewusst qualitativ gehalten, ohne Eurobeträge, weil die Kosten stark vom Einzelfall abhängen.
 - Link als Klartext ohne https:// (laufender Fachpost, kein Sonderanlass).
 
