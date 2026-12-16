@@ -2,13 +2,27 @@
 
 Stand 16.12.2026 · Abgestimmte Produktplanung für österreichische Gebäudetechnikbüros und Energieberatung. Die technische Umsetzung ist ein Vorschlag. Grundlage ist eine statische Prüfung von [normdex-app auf develop](https://github.com/zZen0m/normdex-app/tree/develop). Ein Gerätetest steht aus.
 
+## Produktvision
+
+Normdex soll schrittweise zu einer **modularen Plattform für österreichische Energie- und Gebäudetechnikplanung** wachsen. Büros erfassen Projektdaten einmal, vergleichen Systeme und können Ergebnisse zwischen fachlich zusammengehörigen Rechnern übernehmen.
+
 ## Reihenfolge
 
 1. [[T052-wirtschaftlichkeit-layout-skalierung]] · Eingabespalten nach verfügbarer Breite anordnen. Live-Auswertung auch auf kleinen Laptopfenstern erreichbar halten. Mit [[T056-app-ux-gemeinsam-pruefen]] am Gerät prüfen.
 2. [[T057-emissionen-wirtschaftlichkeit]] · Emissionen als optionaler Schritt innerhalb der Wirtschaftlichkeitsberechnung. Jede bestehende Wirtschaftlichkeitslizenz umfasst diese Funktion.
 3. [[T034-excel-export-wirtschaftlichkeitsbericht]] · Bearbeitbare Daten und Ergebnisse einschließlich optionaler Emissionsauswertung. Dieselben Daten wie im PDF verwenden.
 
-T053 (Bearbeitungsmodus und Herkunft der Standardwerte) und T054 (gemeinsame Bedienelemente) bleiben separat offen. Weitere Verbesserungen sind Projektkopien T040, Referenzwerte T041 und Teamkommentare T039. Für Kopien und Referenzwerte Herkunft und Stand sichtbar machen.
+## Weitere bestätigte Verbesserungen
+
+Die Reihenfolge T052 → T057 → T034 bleibt bestehen. Die folgenden Aufgaben haben noch keinen festen Liefertermin.
+
+- [[T061-interaktives-beispielprojekt]] · Energiepreis ändern, Wirkung erkennen und Beispielbericht öffnen.
+- [[T040-projekt-duplizieren]] · Wiederkehrende Eingaben durch unabhängige Projektkopien sparen.
+- [[T053-wirtschaftlichkeit-bedienzustaende]] und [[T041-referenzwerte-kostenkategorien-systeme]] · Herkunft, Stand und eigene Änderungen bei Vorschlagswerten sichtbar machen.
+- [[T062-optionale-berechnungsstaende]] · Auf Wunsch einen Bericht mit seinem Berechnungsstand sichern.
+- [[T063-hinweise-ungewoehnliche-eingaben]] · Auffällige Werte direkt am Feld erklären. Zulässige Sonderfälle bleiben möglich.
+
+T054 (gemeinsame Bedienelemente) und T039 (Teamkommentare) bleiben separat offen.
 
 ## Emissionen in der Wirtschaftlichkeitsberechnung
 

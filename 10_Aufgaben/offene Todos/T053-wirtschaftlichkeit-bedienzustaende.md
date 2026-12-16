@@ -97,3 +97,7 @@ Quelle: `03_external/sharepoint-normdex/03_Product-Development/03_Normen/OENORM_
 - [ ] Keine Änderung an Berechnungsergebnissen bestehender Projekte.
 
 Siehe auch: [[T052-wirtschaftlichkeit-layout-skalierung]], [[T054-wirtschaftlichkeit-designsystem]]
+
+## Ergänzung vom 16.12.2026
+
+Bei einem Vorschlagswert die Quelle und ihren Stand zugänglich machen. Eigene Änderungen direkt am Feld kennzeichnen. Beim Zurücksetzen erscheinen wieder Vorschlagswert und Herkunft. Die Kennzeichnung einer Änderung ist unabhängig von [[T063-hinweise-ungewoehnliche-eingaben]].

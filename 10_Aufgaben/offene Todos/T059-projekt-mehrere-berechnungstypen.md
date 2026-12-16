@@ -18,3 +18,7 @@ Vor Einführung des ersten eigenständigen Zusatzrechners Projektdaten trennen. 
 ## Notizen / Fortschritt
 
 Planungsgrundlage vom 16.12.2026 · [[Normdex Fahrplan für Berechnungen und Lizenzen]]
+
+## Ergänzung vom 16.12.2026
+
+Die Sicherung früherer Berechnungsstände ist optional. [[T062-optionale-berechnungsstaende]] beschreibt die Nutzerfunktion. Technische Versionsangaben für Rechenkern und Datenformat bleiben davon unabhängig.

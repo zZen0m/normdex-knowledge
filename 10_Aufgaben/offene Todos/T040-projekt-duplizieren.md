@@ -46,3 +46,7 @@ Im Code existiert bereits ein Duplizier-Muster auf niedrigerer Ebene: `handleDup
 - [ ] Der Nutzer kann den Namen des Duplikats vor dem Anlegen anpassen.
 - [ ] Ein `project_duplicated`-Audit-Event wird erzeugt.
 - [ ] Bestehendes Projekt bleibt unverändert erhalten.
+
+## Ergänzung vom 16.12.2026
+
+Die Projektkopie ist ausdrücklich gewünscht, insbesondere für wiederkehrende Eingaben. Auch nach späteren Änderungen an der Kopie muss das Original unverändert bleiben. Sobald T057 umgesetzt ist, die Emissionseingaben je System in den Kopiertest aufnehmen.

@@ -42,6 +42,9 @@ Diese Datei ist die Übersicht. Detailinformationen stehen immer in der jeweilig
 
 | ID   | Todo                                             | Bereich                                       | Status      |
 | ---- | ------------------------------------------------ | --------------------------------------------- | ----------- |
+| T063 | [[T063-hinweise-ungewoehnliche-eingaben]] | App / Eingabe | offen |
+| T062 | [[T062-optionale-berechnungsstaende]] | App / Berichte | offen |
+| T061 | [[T061-interaktives-beispielprojekt]] | App / Einstieg | offen |
 | T060 | [[T060-modulrechte-lizenzplaetze]] | App / Lizenzen | offen |
 | T059 | [[T059-projekt-mehrere-berechnungstypen]] | App / Architektur | offen |
 | T058 | [[T058-bedarf-weitere-rechner]] | Produkt / Österreich | offen |
@@ -118,4 +121,4 @@ Die früheren Einzel-Todos `T003` bis `T011` wurden in [[T013-lizenzsystem-rollo
 
 ## Nächste freie ID
 
-`T061`
+`T064`

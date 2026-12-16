@@ -23,3 +23,7 @@ Für jeden Punkt die Beobachtung und die gemeinsame Entscheidung festhalten. Bes
 ## Planung vom 16.12.2026
 
 Die Reihenfolge ist geklärt. Zuerst T052, dann T057, danach T034. Der Vergleich am Laptop und großen Bildschirm steht noch aus. Bei den Rahmenbedingungen sind Speichern und Abbrechen im Code vorhanden. Sichtbarkeit beim Scrollen und Verständlichkeit der Navigationssperre prüfen. Siehe [[Normdex Fahrplan für Berechnungen und Lizenzen]].
+
+## Ergänzung vom 16.12.2026
+
+Das interaktive Beispielprojekt aus Punkt 5 ist als eigene Aufgabe [[T061-interaktives-beispielprojekt]] aufgenommen. Der konkrete Einstieg bleibt zu prüfen.

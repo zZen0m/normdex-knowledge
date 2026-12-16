@@ -39,3 +39,7 @@ Ergänzend wurde die Idee diskutiert, bei Übernahme eines Vorschlagswerts autom
 - [ ] Vorschlagswerte sind jederzeit überschreibbar, keine Pflichtübernahme.
 - [ ] Bestehende Projekte ohne Anlagentyp-Zuordnung bleiben unverändert funktionsfähig.
 - [ ] Quellenverweis im PDF-Bericht ist umgesetzt, sobald die offene Frage zur Werte-Quelle geklärt ist (kann als Folge-Task abgespalten werden, falls die Klärung sich verzögert).
+
+## Ergänzung vom 16.12.2026
+
+Bei übernommenen Kostenwerten Quelle und Stand in der App zugänglich machen. Nach einer Änderung den Wert als eigene Eingabe kennzeichnen. Die ursprüngliche Quelle belegt nur den Vorschlag. Siehe [[T053-wirtschaftlichkeit-bedienzustaende]].
