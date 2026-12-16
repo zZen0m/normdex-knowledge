@@ -36,10 +36,16 @@ Diese Datei ist die Übersicht. Detailinformationen stehen immer in der jeweilig
 
 ## Referenzdokumente
 
+- [[Normdex Fahrplan für Berechnungen und Lizenzen]] · Reihenfolge für die App **T052 → T057 → T034**. T058 bereitet die spätere Auswahl vor. T059 und T060 betreffen eigenständige Rechner.
+
 ## Offene Todos
 
 | ID   | Todo                                             | Bereich                                       | Status      |
 | ---- | ------------------------------------------------ | --------------------------------------------- | ----------- |
+| T060 | [[T060-modulrechte-lizenzplaetze]] | App / Lizenzen | offen |
+| T059 | [[T059-projekt-mehrere-berechnungstypen]] | App / Architektur | offen |
+| T058 | [[T058-bedarf-weitere-rechner]] | Produkt / Österreich | offen |
+| T057 | [[T057-emissionen-wirtschaftlichkeit]] | App / Berechnung | offen |
 | T056 | [[T056-app-ux-gemeinsam-pruefen]] | App / UX-Review | offen |
 | T055 | [[T055-reichweite-planungsbueros-analysieren]] | Landingpage / Reichweite | offen |
 | T054 | [[T054-wirtschaftlichkeit-designsystem]]         | App / Wirtschaftlichkeitsberechnung / Frontend-Refactor | offen |
@@ -112,4 +118,4 @@ Die früheren Einzel-Todos `T003` bis `T011` wurden in [[T013-lizenzsystem-rollo
 
 ## Nächste freie ID
 
-`T057`
+`T061`

@@ -59,3 +59,7 @@ Zur Datenlage: Für `app.normdex.at` existieren keine Nutzungszahlen. Plausible 
 - [ ] Beschriftungen der Preisentwicklungsraten brechen bei 1585 px auf höchstens zwei Zeilen um.
 - [ ] Unter 1024 px ist die Seite ohne horizontales Scrollen bedienbar.
 - [ ] Keine Änderung an Berechnungslogik oder gespeicherten Daten.
+
+## Planung vom 16.12.2026
+
+Erste Priorität vor [[T057-emissionen-wirtschaftlichkeit]]. Formularbreite und erreichbare Live-Auswertung gemeinsam prüfen. Die Bedienzustände aus T053 bleiben ein separates Arbeitspaket. Siehe [[Normdex Fahrplan für Berechnungen und Lizenzen]].

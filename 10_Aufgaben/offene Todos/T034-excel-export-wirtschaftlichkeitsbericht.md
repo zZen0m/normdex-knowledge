@@ -70,3 +70,7 @@ Der Export soll klar als von OneText / Normdex erzeugt erkennbar sein. Das Workb
 ## Notizen / Fortschritt
 
 - 2026-06-28: Todo aus Nutzanfrage angelegt. Standardentscheidung: bearbeitbarer Export ohne vollständige Excel-Formel-/Berechnungslogik.
+
+## Planung vom 16.12.2026
+
+Dritte Priorität nach T052 und [[T057-emissionen-wirtschaftlichkeit]]. Bei aktivierter Emissionsauswertung ein eigenes Tabellenblatt mit Mengen, Faktoren, Quellen, Referenz, Laufzeit, Differenzen und €/t CO₂e vorsehen. Ergebnisse mit PDF und App abgleichen. Ohne Emissionsdaten bleibt der bisher geplante Export vollständig nutzbar. Siehe [[Normdex Fahrplan für Berechnungen und Lizenzen]].

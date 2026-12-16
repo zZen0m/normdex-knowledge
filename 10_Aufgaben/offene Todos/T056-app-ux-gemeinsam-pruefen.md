@@ -19,3 +19,7 @@ Den aktuellen App-Stand gemeinsam am PC durchgehen. Pro Punkt die Beobachtung pr
 ## Abschluss
 
 Für jeden Punkt die Beobachtung und die gemeinsame Entscheidung festhalten. Beschlossene Änderungen anschließend in den verlinkten Aufgaben ergänzen oder separat erfassen. Dieses To-do dient der Besprechung.
+
+## Planung vom 16.12.2026
+
+Die Reihenfolge ist geklärt. Zuerst T052, dann T057, danach T034. Der Vergleich am Laptop und großen Bildschirm steht noch aus. Bei den Rahmenbedingungen sind Speichern und Abbrechen im Code vorhanden. Sichtbarkeit beim Scrollen und Verständlichkeit der Navigationssperre prüfen. Siehe [[Normdex Fahrplan für Berechnungen und Lizenzen]].
