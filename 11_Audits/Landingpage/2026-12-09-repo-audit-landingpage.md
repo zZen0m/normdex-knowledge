@@ -133,3 +133,16 @@ Vor Veröffentlichung die vier priorisierten Punkte Release-Abgleich, Hero-Konsi
 ## 11. Offene Unsicherheiten / Punkte zur manuellen Prüfung
 
 Mobile Layouts bei 360/390 px, horizontales Scrollen und Lesbarkeit der Lightbox; tatsächliche reCAPTCHA-/Kontakt-/Newsletter-Antworten; Checkout mit einer und mehreren Lizenzen; GA4-Konfiguration und Conversion-Deduplizierung nach Zusammenführung; Produktionscache, Redirects und 404-Antworten; aktuelle SEO-Leistung. Keine Live-Formulare oder E-Mails ausgelöst. Keine LP-Dateien in diesem Audit geändert.
+
+## Umsetzungsnachtrag 2026-12-09
+
+Auf Nutzeranweisung in folgender Reihenfolge auf develop umgesetzt und lokal committed:
+
+1. `6b440c1`: main konfliktfrei nach develop integriert. main ist jetzt Vorfahr von develop; GA4- und Inhaltsänderungen sowie der neue Bericht sind erhalten.
+2. `f5bf115`: Kontaktformular synchronisiert funktionale Zustimmung und Widerruf unmittelbar, einschließlich Änderungen aus anderem Tab und ungültigem gespeicherten JSON. Drei Regressionstests bestanden. Im lokalen Browser Formularfreigabe nach Zustimmung ohne Neuladen bestätigt; keine Nachricht versendet.
+3. `18a4c61`: Hero nutzt Berichtstabelle 3.1 mit 30 Jahren, WP, WP mit PV und Gas sowie passender Skalierung, Sieger und Ersparnis 47.359,27 € gegenüber Gas. Bestehende Datentests auf das aktuelle PDF angepasst.
+4. `65386b4`: lastmod für Startseite und Beispiel-PDF aktualisiert. WebP-Kacheln mit 720 px Breite hinzugefügt; hochauflösende PNGs bleiben für Lightbox und Fallback verfügbar. WebP-Dateien zusammen 280.172 Bytes statt 1.230.740 Bytes PNG, rund 77,2 % weniger Übertragung für die Kacheln. Browser bestätigt geladenes WebP und funktionierende PNG-Lightbox.
+
+Die vorgeschlagene Präzisierung der Testangebots-Texte wurde vom Nutzer ausdrücklich ausgeschlossen und nicht umgesetzt. Hero/CTA/Pricing sind bezüglich dieser Texte unverändert gegenüber main.
+
+Verifikation: 29 Tests in 6 Dateien bestanden, TypeScript bestanden, ESLint ohne Fehler (eine aus main übernommene Fast-Refresh-Warnung in GoogleAnalytics), Produktionsbuild und alle 14 Prerender-Prüfungen erfolgreich. Desktop-Hero und mobile Startseite/Berichtsvorschau mit 390 px Browserbreite geprüft; Dokumentbreite entspricht Viewport-Inhaltsbreite, kein horizontaler Überlauf. Funktionale Cookies im temporären Testbrowser erlaubt, Analytics nicht erlaubt. VPS, Checkout und E-Mail-Versand nicht betätigt. Arbeitsverzeichnis nach Commit sauber; nicht gepusht oder deployed.

@@ -2,7 +2,8 @@
 
 **Phase:** App / Wirtschaftlichkeitsberechnung / Eingabe  
 **Priorität:** P2 · UX-Verbesserung  
-**Status:** offen  
+**Status:** erledigt (lokal)
+**Abgeschlossen:** 2026-12-16
 **Datum:** 2026-08-08
 
 ## Ziel
@@ -51,10 +52,9 @@ Quelle: `03_external/sharepoint-normdex/03_Product-Development/03_Normen/OENORM_
 - **Navigation während des Bearbeitens freigeben**
   - `disabled={isEditingGlobal}` in `EconomicsForm.tsx:1478` entfernen.
   - Beim Sectionwechsel mit ungespeicherten Änderungen Dialog: Speichern / Verwerfen / Bleiben. Der Dirty-Zustand ist über `formState.isDirty` von react-hook-form verfügbar.
-  - Gleiche Rückfrage bei den neuen Weiter-/Zurück-Schaltflächen.
 - **Normwerte korrigieren** (zuerst, unabhängig von der Darstellung)
   - `discount_rate_pct` in `economics.py:80` von 5 auf 2,5 korrigieren.
-  - Für `pm_disposal` (`:95`) entscheiden: entweder als bewusst gesetzten Hauswert kennzeichnen und im Bericht entsprechend ausweisen, oder auf `None` setzen und die Eingabe verpflichtend machen. Ein normativer Vorschlagswert existiert dafür nicht.
+  - `pm_disposal` (`:95`) bleibt bei 3,0 und wird als bewusst gesetzter Hauswert gekennzeichnet (z.B. „Annahme Normdex, anpassbar") und im Bericht entsprechend ausgewiesen (entschieden 2026-12-13, siehe offene Fragen). Ein normativer Vorschlagswert existiert dafür nicht.
   - Prüfen, ob bestehende Projekte den fehlerhaften Zinssatz-Fallback tatsächlich angewendet haben. Da das Frontend den Wert immer mitsendet, greift der Fallback vermutlich nie — vor der Änderung verifizieren.
 - **Vorschlagswerte sichtbar machen**
   - Eine einzige Quelle für die Werte aus Tabelle 4, aus der Frontend-Anzeige und Backend-Fallback gemeinsam gespeist werden.
@@ -69,32 +69,31 @@ Quelle: `03_external/sharepoint-normdex/03_Product-Development/03_Normen/OENORM_
   - Überschrift „Standardwerte gemäß ÖNORM M 7140" bleibt als schmale Zeile sichtbar, standardmäßig geschlossen. Titel auf „Vorschlagswerte" ändern, passend zur Tabellenüberschrift der Norm.
   - Tabelle und der Hinweis zu Großgewerbe/Industrie öffnen sich auf Klick.
   - Quellenangabe ergänzen (ÖNORM M 7140:2021-01, Abschnitt 6.3, Tabelle 4), da die Norm die Nennung der Quelle im Bericht verlangt.
-- **Weiter-/Zurück-Navigation**
-  - Fußbereich am Ende jeder Section mit „Zurück" und „Weiter zu: <nächster Schritt>".
-  - Sidebar bleibt für freie Sprünge, die Schaltflächen bedienen den normalen Durchlauf.
-  - Gesperrte Schritte (`status === "locked"`) müssen im Weiter-Ziel berücksichtigt werden.
+- **Schrittführung und Tabellen**
+  - Die linke Schrittnavigation genügt. Die zusätzliche Navigation am Abschnittsende entfällt gemäß T056.
+  - Systemreiter, Aktionen und Spaltenüberschriften bleiben beim Scrollen sichtbar.
 
-## Offene Fragen (vor Umsetzung klären)
+## Entscheidungen und Umsetzung am 16.12.2026
 
-- [x] ~~Welcher Zinssatz gilt — 2,5 % oder 5 %?~~ Geklärt am 2026-08-08: ÖNORM M 7140:2021-01, Tabelle 4 nennt 2,5 %. Das Backend ist falsch.
-- [ ] Woher stammt der Backend-Wert `pm_disposal = 3.0`? Die Norm kennt keinen Vorschlagswert für Entsorgungskosten. Eigener Erfahrungswert mit belegbarer Quelle, oder ersatzlos streichen?
-- [ ] Wo liegt künftig die einzige Quelle der Vorschlagswerte — Backend liefert sie an das Frontend aus, oder geteilte Konstantendatei?
-- [ ] Sollen bestehende Projekte, in denen ein Wert zufällig exakt dem Vorschlagswert entspricht, als „Vorschlagswert" oder als „Individuell" markiert werden? (Gespeichert sind sie als expliziter Wert, semantisch ist das ein Unterschied.)
-- [ ] Die Norm verlangt, eingesetzte Werte samt Quelle im Bericht auszuweisen. Soll der neue Standard-/Individuell-Marker diese Angabe automatisch in den PDF-Bericht übernehmen, oder ist das ein eigener Folge-Task?
+- Die API definiert die Werte in `app/economic_rates.json`. Für getrennte Docker-Builds enthält das Frontend eine Kopie. Ein Test prüft die Übereinstimmung.
+- Explizit gespeicherte Werte gelten auch bei gleichem Zahlenwert als individuell. Zurücksetzen entfernt den Eintrag. Positionen verwenden dann die Projektvorgabe, Projekte den informativen Vorschlag oder die Normdex-Annahme für Entsorgung.
+- Das PDF nennt die Quelle geerbter Projektwerte in der Übersicht. Die einzelnen Positionen zeigen den wirksamen Satz. Die Herkunft je Position erscheint im Formular.
+- Variante A trennt Ansicht und Bearbeitung. Eine Momentaufnahme für den gesamten Abschnitt ermöglicht das Verwerfen über Systemwechsel hinweg.
+- Alle 13 lokal gespeicherten Berechnungen lieferten im Vorher-Nachher-Vergleich identische Ergebnisse. Die sieben Projekte mit Eingaben enthielten explizite Werte für Zins und Entsorgung. Keine Datenmigration.
 
 ## Akzeptanzkriterien
 
-- [ ] Beim Öffnen der Rahmenbedingungen ist kein Feld ausgegraut; alle Werte sind in voller Textfarbe lesbar.
-- [ ] Echt deaktivierte Bedienelemente sind optisch klar von schreibgeschützten Feldern unterscheidbar.
-- [ ] Die linke Navigation ist im Bearbeiten-Modus bedienbar.
-- [ ] Ein Wechsel mit ungespeicherten Änderungen führt zu einer Rückfrage; nichts geht ungefragt verloren, nichts wird ungefragt gespeichert.
-- [ ] Der Backend-Fallback für den kalkulatorischen Zinssatz beträgt 2,5 und stimmt damit mit ÖNORM Tabelle 4 überein.
-- [ ] Ein leeres Preisentwicklungs-Feld zeigt den Vorschlagswert als Platzhalter, und dieser stimmt mit dem tatsächlich angewendeten Backend-Fallback überein.
-- [ ] Vorschlagswert und individuell gesetzt sind am Feld unterscheidbar; die Beschriftung transportiert den informativen Charakter.
-- [ ] Keine Feldbeschriftung behauptet einen normativen Standard, den die ÖNORM nicht festlegt (Betrachtungszeitraum, Entsorgungsrate).
-- [ ] Der Infokasten ist beim Öffnen geschlossen und belegt höchstens eine Zeile.
-- [ ] Jede Section außer der letzten hat eine Weiter-Schaltfläche, jede außer der ersten eine Zurück-Schaltfläche.
-- [ ] Keine Änderung an Berechnungsergebnissen bestehender Projekte.
+- [x] Beim Öffnen der Rahmenbedingungen ist kein Feld ausgegraut; alle Werte sind in voller Textfarbe lesbar.
+- [x] Echt deaktivierte Bedienelemente sind optisch klar von schreibgeschützten Feldern unterscheidbar.
+- [x] Die linke Navigation ist im Bearbeiten-Modus bedienbar.
+- [x] Ein Wechsel mit ungespeicherten Änderungen führt zu einer Rückfrage; nichts geht ungefragt verloren, nichts wird ungefragt gespeichert.
+- [x] Der Backend-Fallback für den kalkulatorischen Zinssatz beträgt 2,5 und stimmt damit mit ÖNORM Tabelle 4 überein.
+- [x] Ein leeres Preisentwicklungs-Feld zeigt den Vorschlagswert als Platzhalter, und dieser stimmt mit dem tatsächlich angewendeten Backend-Fallback überein.
+- [x] Vorschlagswert und individuell gesetzt sind am Feld unterscheidbar; die Beschriftung transportiert den informativen Charakter.
+- [x] Keine Feldbeschriftung behauptet einen normativen Standard, den die ÖNORM nicht festlegt (Betrachtungszeitraum, Entsorgungsrate).
+- [x] Der Infokasten ist beim Öffnen geschlossen und belegt höchstens eine Zeile.
+- [x] Die linke Schrittnavigation bleibt der einzige Schrittwechsel. Systemreiter und Spaltenköpfe bleiben beim Scrollen sichtbar.
+- [x] Keine Änderung an Berechnungsergebnissen bestehender Projekte.
 
 Siehe auch: [[T052-wirtschaftlichkeit-layout-skalierung]], [[T054-wirtschaftlichkeit-designsystem]]
 

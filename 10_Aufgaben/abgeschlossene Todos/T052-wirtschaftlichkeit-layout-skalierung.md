@@ -2,7 +2,8 @@
 
 **Phase:** App / Wirtschaftlichkeitsberechnung / Darstellung  
 **Priorität:** P2 · UX-Verbesserung / Responsive  
-**Status:** offen  
+**Status:** erledigt  
+**Abgeschlossen:** 2026-12-16  
 **Datum:** 2026-08-08
 
 ## Ziel
@@ -27,7 +28,7 @@ Zweiter Effekt: Das KPI-Panel ist `hidden xl:block` (`EconomicsForm.tsx:2704`). 
 
 Zur Datenlage: Für `app.normdex.at` existieren keine Nutzungszahlen. Plausible trackt ausschließlich die Landingpage `normdex.at`; `apps/frontend/index.html` enthält kein Tracking-Script, und die dortige CSP würde `analytics.normdex.at` ohnehin blockieren. Eine eigene Instrumentierung wurde bewusst verworfen. Das ist vertretbar, weil Container Queries stufenlos arbeiten und deshalb keinen konkreten px-Schwellwert benötigen.
 
-## Umsetzung
+## Ursprünglicher Umsetzungsvorschlag
 
 - **Container Queries einführen**
   - `@tailwindcss/container-queries` installieren (Tailwind 3.3.5 braucht das Plugin; ab Tailwind 4 nativ) und in `tailwind.config.ts` registrieren.
@@ -45,21 +46,47 @@ Zur Datenlage: Für `app.normdex.at` existieren keine Nutzungszahlen. Plausible 
   - Linke Navigation wird zum kompakten Schrittwähler oben statt zum vollbreiten Block über dem Inhalt.
   - KPI-Panel über Schaltfläche als Overlay erreichbar.
 
-## Offene Fragen (vor Umsetzung klären)
+## Geklärte Fragen
 
-- [ ] Ab welcher Spaltenbreite genau soll von 3 auf 2 Karten gewechselt werden? Richtwerte oben sind aus dem Inhalt abgeleitet, nicht gemessen — am realen Aufbau nachjustieren.
-- [ ] Soll die 220-px-Navigation bei knappem Platz ebenfalls auf eine Icon-Leiste schrumpfen, oder bleibt sie bis 1024 px in voller Breite?
+- [x] Ab welcher Spaltenbreite genau soll von 3 auf 2 Karten gewechselt werden? Richtwerte oben sind aus dem Inhalt abgeleitet, nicht gemessen — am realen Aufbau nachjustieren.
+- [x] Soll die 220-px-Navigation bei knappem Platz ebenfalls auf eine Icon-Leiste schrumpfen, oder bleibt sie bis 1024 px in voller Breite?
 
 ## Akzeptanzkriterien
 
-- [ ] Kein Eingabefeld der Rahmenbedingungen ist bei 1366 px Viewport schmaler als 180 px.
-- [ ] Beim stufenlosen Schmalerziehen von 1920 auf 1024 px gibt es keine Stelle, an der das Layout durch Wegfall eines Elements breiter wird.
-- [ ] Das KPI-Panel bleibt zwischen 1024 und 1280 px erreichbar (mindestens als eingeklappte Leiste).
-- [ ] Wer das Panel manuell aufklappt, behält es aufgeklappt, auch wenn die Breite darunter fällt.
-- [ ] Beschriftungen der Preisentwicklungsraten brechen bei 1585 px auf höchstens zwei Zeilen um.
-- [ ] Unter 1024 px ist die Seite ohne horizontales Scrollen bedienbar.
-- [ ] Keine Änderung an Berechnungslogik oder gespeicherten Daten.
+- [x] Kein Eingabefeld der Rahmenbedingungen ist bei 1366 px Viewport schmaler als 180 px.
+- [x] Beim stufenlosen Schmalerziehen von 1920 auf 1024 px gibt es keine Stelle, an der das Layout durch Wegfall eines Elements breiter wird.
+- [x] Das KPI-Panel bleibt zwischen 1024 und 1280 px erreichbar (mindestens als eingeklappte Leiste).
+- [x] Wer das Panel manuell aufklappt, behält es aufgeklappt, auch wenn die Breite darunter fällt.
+- [x] Beschriftungen der Preisentwicklungsraten brechen bei 1585 px auf höchstens zwei Zeilen um.
+- [x] Unter 1024 px ist die Seite ohne horizontales Scrollen bedienbar.
+- [x] Keine Änderung an Berechnungslogik oder gespeicherten Daten.
 
 ## Planung vom 16.12.2026
 
 Erste Priorität vor [[T057-emissionen-wirtschaftlichkeit]]. Formularbreite und erreichbare Live-Auswertung gemeinsam prüfen. Die Bedienzustände aus T053 bleiben ein separates Arbeitspaket. Siehe [[Normdex Fahrplan für Berechnungen und Lizenzen]].
+
+## Abschluss am 16.12.2026
+
+Gemeinsam in [[T056-app-ux-gemeinsam-pruefen]] entschieden und lokal auf develop umgesetzt. Im selben Projekt hatte eine Verbreiterung des Chrome-Fensters von 1280 auf 1284 px das Formular von etwa 683 auf 343 px verkleinert.
+
+- Native CSS-Container-Queries steuern die Karten ohne zusätzliches Tailwind-Plugin. Ab 700 px Formularbreite stehen zwei Karten nebeneinander, ab 1140 px drei im Verhältnis 4 zu 3 zu 5. „Finanzen“ teilt seine Felder erst ab 424 px Innenbreite in zwei Spalten. Auch ÖNORM-Hinweise und Sensitivitätsanalyse reagieren auf den verfügbaren Platz.
+- In der Berechnung klappt die Hauptnavigation unter 1856 CSS-Pixeln auf 72 px ein. Die Berechnungsnavigation bleibt bis einschließlich 1024 px vollständig sichtbar. Unter 1568 px wird die Vorschau zur 64 px breiten Leiste. Flexible Außenabstände gleichen die automatische Umstellung aus. Eine manuelle Vorschauwahl bleibt gespeichert und hat Vorrang.
+- Unter 1024 px stehen Schrittwähler und Vorschau-Dialog zur Verfügung. Beim Wechsel zurück zur Desktopansicht gilt wieder die gespeicherte Wahl.
+- Frontend-Build und alle 57 Tests erfolgreich, darunter vier neue Regressionstests. Berechnungslogik, Projektdaten und Datenbankschema blieben bei T052 unverändert.
+
+### Browserprüfung mit Beispieldaten
+
+Die Rahmenbedingungen wurden bei 20 Breiten von 320 bis 2560 CSS-Pixeln mit simuliertem Platz für Hauptnavigation und Scrollleiste geprüft. Kein horizontaler Seitenüberlauf. Die Messwerte beziehen sich auf die automatische Einstellung.
+
+| Fensterbreite | Beobachtung |
+| --- | --- |
+| 768 px | Schrittwähler und Vorschau-Dialog bedienbar |
+| 1024 bis 1280 px | Vorschau als Leiste erreichbar |
+| 1280 / 1284 px | Formular 813 / 817 px breit, jeweils zwei Karten oben |
+| 1366 px | Schmalstes Eingabefeld 180 px, USt-Modus vollständig lesbar |
+| 1567 / 1568 px | Formular jeweils 845 px breit |
+| 1585 px | Preisraten-Beschriftungen maximal zweizeilig |
+| 1855 / 1856 px | Formular jeweils 917 px breit |
+| 2560 px | Drei Karten nebeneinander |
+
+Manuell geöffnete Vorschau bei 1024 px und nach erneutem Laden bei 1280 px geprüft. Der physische Laptopvergleich der Schriftwirkung bleibt bei T056, Punkt 3.

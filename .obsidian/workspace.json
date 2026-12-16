@@ -4,11 +4,23 @@
     "type": "split",
     "children": [
       {
-        "id": "b362fe355216ee63",
+        "id": "eafd59e06f7e4fdd",
         "type": "tabs",
         "children": [
           {
-            "id": "abc71b05b535aeb4",
+            "id": "60cc78a8c8a8522a",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "04_Marketing/Beispielbericht.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Beispielbericht"
+            }
+          },
+          {
+            "id": "5282437f8ce3e49a",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,45 +34,17 @@
             }
           },
           {
-            "id": "e3a40884371709c9",
+            "id": "9b490647210a077c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04_Marketing/Google Ads - Setup-Anleitung.md",
+                "file": "10_Aufgaben/offene Todos/T056-app-ux-gemeinsam-pruefen.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Google Ads - Setup-Anleitung"
-            }
-          },
-          {
-            "id": "fa23768e8172987c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "04_Marketing/LinkedIn/Entwürfe/2026-12-15-entsorgungskosten-am-ende-der-nutzungsdauer.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2026-12-15-entsorgungskosten-am-ende-der-nutzungsdauer"
-            }
-          },
-          {
-            "id": "bb53908fac4b1be1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "04_Marketing/Google Ads - Keywords und Anzeigen.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Google Ads - Keywords und Anzeigen"
+              "title": "T056-app-ux-gemeinsam-pruefen"
             }
           }
         ],
@@ -123,7 +107,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 482.5
+    "width": 367.5
   },
   "right": {
     "id": "0f52576ef247b6d4",
@@ -228,53 +212,53 @@
       "bases:Neue Base erstellen": false
     }
   },
-  "active": "fa23768e8172987c",
+  "active": "9b490647210a077c",
   "lastOpenFiles": [
-    "11_Audits/Landingpage/2026-12-09-repo-audit-landingpage.md",
-    "04_Marketing/LinkedIn/Entwürfe/2026-12-15-entsorgungskosten-am-ende-der-nutzungsdauer-banner.png",
-    "04_Marketing/LinkedIn/Entwürfe/2027-03-09-variantenvergleich-objektiv-machen-banner.png",
-    "04_Marketing/Beispielbericht.pdf",
-    "04_Marketing/PRJ-157013_Wärmeversorgung_Bürogebäude_Systemvergleich.pdf",
-    "04_Marketing/LinkedIn/01 Schreib- und Designvorgaben LinkedIn.md.tmp.4760.e0e16a2a9a65",
-    "04_Marketing/LinkedIn/Entwürfe/2027-01-12-pdf-report-als-gespraech-mit-dem-kunden-banner.png",
-    "04_Marketing/LinkedIn/Entwürfe/2027-01-26-kapitalwert-vs-amortisationszeit-banner.png",
-    "04_Marketing/LinkedIn/Entwürfe/2027-03-09-variantenvergleich-objektiv-machen.md",
-    "04_Marketing/LinkedIn/Entwürfe/2027-02-23-sensitivitaetsanalyse-banner.png",
-    "04_Marketing/LinkedIn/Design-Vorlagen/HTML/2027-02-09-unterschiedliche-nutzungsdauer-vergleichbar-machen.html.tmp.4760.1812d70778e8",
-    "04_Marketing/LinkedIn/Design-Vorlagen/HTML/2027-02-09-unterschiedliche-nutzungsdauer-vergleichbar-machen.html.tmp.4760.60248a6b26b3",
-    "04_Marketing/LinkedIn/Design-Vorlagen/HTML/2027-02-23-sensitivitaetsanalyse.html.tmp.4760.ebeb4af9a865",
-    "04_Marketing/LinkedIn/Design-Vorlagen/HTML/2027-01-12-pdf-report-als-gespraech-mit-dem-kunden.html.tmp.4760.6372e709f915",
-    "04_Marketing/LinkedIn/Design-Vorlagen/HTML/2027-01-12-pdf-report-als-gespraech-mit-dem-kunden.html.tmp.4760.744d89665dc0",
-    "04_Marketing/LinkedIn/Design-Vorlagen/HTML/2027-01-12-pdf-report-als-gespraech-mit-dem-kunden.html.tmp.4760.d6430358159e",
-    "04_Marketing/LinkedIn/Entwürfe/2027-02-09-unterschiedliche-nutzungsdauer-vergleichbar-machen-banner.png",
-    "04_Marketing/LinkedIn/Design-Vorlagen/HTML/2027-03-09-variantenvergleich-objektiv-machen.html",
-    "04_Marketing/LinkedIn/Design-Vorlagen/HTML/assets/bg.png",
-    "04_Marketing/LinkedIn/Design-Vorlagen/HTML/assets/logo.svg",
-    "04_Marketing/LinkedIn/Entwürfe/2027-01-12-pdf-report-als-gespraech-mit-dem-kunden.md",
-    "04_Marketing/LinkedIn/Entwürfe/2027-01-26-kapitalwert-vs-amortisationszeit.md",
-    "04_Marketing/LinkedIn/Entwürfe/2026-12-15-entsorgungskosten-am-ende-der-nutzungsdauer.md",
-    "04_Marketing/LinkedIn/Archiv/2026-08-04-validierung-abschnitt-10-banner.png",
-    "04_Marketing/LinkedIn/Archiv/2026-07-14-drei-verfahren-kurz-erklaert-banner.png",
-    "04_Marketing/LinkedIn/00 Themenplan.md",
-    "04_Marketing/LinkedIn/Entwürfe/2027-02-23-sensitivitaetsanalyse.md",
-    "04_Marketing/LinkedIn/Entwürfe/2027-02-09-unterschiedliche-nutzungsdauer-vergleichbar-machen.md",
-    "04_Marketing/LinkedIn/01 Schreib- und Designvorgaben LinkedIn.md",
-    "04_Marketing/LinkedIn/Entwürfe/2026-09-22-foerderungen-richtig-einrechnen.md",
-    "04_Marketing/LinkedIn/Entwürfe/2026-09-08-vier-augen-prinzip-im-team.md",
-    "04_Marketing/LinkedIn/Entwürfe/2026-10-06-restwert-am-ende-der-betrachtungsperiode.md",
-    "04_Marketing/LinkedIn/Entwürfe/2026-08-25-kalkulationszinssatz.md",
-    "10_Aufgaben/Aufgaben.md",
-    "10_Aufgaben/offene Todos/T054-wirtschaftlichkeit-designsystem.md",
-    "10_Aufgaben/offene Todos/T053-wirtschaftlichkeit-bedienzustaende.md",
+    "10_Aufgaben/abgeschlossene Todos/T053-wirtschaftlichkeit-bedienzustaende.md",
     "10_Aufgaben/offene Todos/T052-wirtschaftlichkeit-layout-skalierung.md",
-    "10_Aufgaben/abgeschlossene Todos/T026-secret-rotation-und-history-cleanup.md",
-    "04_Marketing/Google Ads - Setup-Anleitung.md",
+    "10_Aufgaben/abgeschlossene Todos/T052-wirtschaftlichkeit-layout-skalierung.md",
+    "10_Aufgaben/Aufgaben.md",
+    "10_Aufgaben/offene Todos/T056-app-ux-gemeinsam-pruefen.md",
+    "04_Marketing/Beispielbericht.pdf",
+    "04_Marketing/LinkedIn/Entwürfe/2027-02-23-unterschiedliche-nutzungsdauer-vergleichbar-machen.md",
+    "10_Aufgaben/offene Todos/T063-hinweise-ungewoehnliche-eingaben.md",
+    "10_Aufgaben/offene Todos/T062-optionale-berechnungsstaende.md",
+    "10_Aufgaben/offene Todos/T061-interaktives-beispielprojekt.md",
+    "10_Aufgaben/offene Todos/T060-modulrechte-lizenzplaetze.md",
+    "10_Aufgaben/offene Todos/T059-projekt-mehrere-berechnungstypen.md",
+    "10_Aufgaben/offene Todos/T058-bedarf-weitere-rechner.md",
+    "10_Aufgaben/offene Todos/T057-emissionen-wirtschaftlichkeit.md",
+    "01_Produkt/Normdex Fahrplan für Berechnungen und Lizenzen.md",
+    "04_Marketing/LinkedIn/Entwürfe/2027-01-12-pdf-report-als-gespraech-mit-dem-kunden.md.tmp.35836.b2deed61a48e",
+    "04_Marketing/LinkedIn/Entwürfe/2027-04-06-variantenvergleich-objektiv-machen.md",
     "04_Marketing/Google Ads - Keywords und Anzeigen.md",
-    "10_Aufgaben/abgeschlossene Todos/T043-oenorm-seite-inhaltlicher-ausbau.md",
-    "10_Aufgaben/offene Todos/T043-oenorm-seite-inhaltlicher-ausbau.md",
-    "10_Aufgaben/abgeschlossene Todos/T042-seo-analyse-landingpage.md",
-    "03_Landingpage/SEO-Analyse-2026-07.md",
-    "10_Aufgaben/offene Todos/T050-ga4-tracking-nach-consent-fix-fast-keine-daten.md",
-    "10_Aufgaben/abgeschlossene Todos/T050-ga4-tracking-nach-consent-fix-fast-keine-daten.md"
+    "04_Marketing/LinkedIn/00 Themenplan.md.tmp.35836.e23bf95dbb14",
+    "04_Marketing/LinkedIn/00 Themenplan.md.tmp.35836.af76c42ca30e",
+    "04_Marketing/LinkedIn/00 Themenplan.md.tmp.35836.e5c5f8a80562",
+    "04_Marketing/LinkedIn/00 Themenplan.md.tmp.35836.9cd93bd70dfd",
+    "04_Marketing/LinkedIn/00 Themenplan.md.tmp.35836.cfa4eb100986",
+    "04_Marketing/LinkedIn/00 Themenplan.md.tmp.35836.48172e2a644f",
+    "04_Marketing/LinkedIn/00 Themenplan.md.tmp.35836.04585ac62a39",
+    "04_Marketing/LinkedIn/00 Themenplan.md.tmp.35836.f6acbdccc4b8",
+    "04_Marketing/LinkedIn/Entwürfe/2027-02-02-kapitalwert-vs-amortisationszeit-banner.png",
+    "04_Marketing/LinkedIn/Entwürfe/2027-02-02-kapitalwert-vs-amortisationszeit.md",
+    "04_Marketing/LinkedIn/Entwürfe/2027-02-09-unterschiedliche-nutzungsdauer-vergleichbar-machen.md",
+    "04_Marketing/LinkedIn/Entwürfe/2027-02-23-unterschiedliche-nutzungsdauer-vergleichbar-machen-banner.png",
+    "04_Marketing/LinkedIn/Entwürfe/2027-02-23-sensitivitaetsanalyse.md",
+    "04_Marketing/LinkedIn/Entwürfe/2027-03-16-sensitivitaetsanalyse-banner.png",
+    "04_Marketing/LinkedIn/Entwürfe/2027-03-16-sensitivitaetsanalyse.md",
+    "04_Marketing/LinkedIn/Entwürfe/2027-04-06-variantenvergleich-objektiv-machen-banner.png",
+    "04_Marketing/LinkedIn/Entwürfe/2027-03-09-variantenvergleich-objektiv-machen.md",
+    "04_Marketing/LinkedIn/Entwürfe/2027-01-26-kapitalwert-vs-amortisationszeit.md",
+    "04_Marketing/LinkedIn/Entwürfe/2027-01-12-pdf-report-als-gespraech-mit-dem-kunden-banner.png",
+    "04_Marketing/LinkedIn/Entwürfe/2027-01-12-pdf-report-als-gespraech-mit-dem-kunden.md",
+    "04_Marketing/LinkedIn/Entwürfe/2026-12-15-entsorgungskosten-am-ende-der-nutzungsdauer-banner.png",
+    "04_Marketing/LinkedIn/Entwürfe/2026-12-15-entsorgungskosten-am-ende-der-nutzungsdauer.md",
+    "01_Produkt/Schreibstil.md",
+    "11_Audits/Landingpage/2026-12-09-repo-audit-landingpage.md",
+    "04_Marketing/LinkedIn/Entwürfe/2027-03-09-variantenvergleich-objektiv-machen-banner.png",
+    "04_Marketing/LinkedIn/Entwürfe/2027-01-26-kapitalwert-vs-amortisationszeit-banner.png",
+    "04_Marketing/LinkedIn/Entwürfe/2027-02-23-sensitivitaetsanalyse-banner.png",
+    "04_Marketing/LinkedIn/Entwürfe/2027-02-09-unterschiedliche-nutzungsdauer-vergleichbar-machen-banner.png"
   ]
 }

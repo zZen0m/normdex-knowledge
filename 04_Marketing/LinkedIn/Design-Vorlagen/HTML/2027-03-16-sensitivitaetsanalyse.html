@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="assets/base.css">
+<style>
+  /* Werte 1:1 aus dem öffentlichen Beispielbericht (Bürogebäude), Tabelle 6.2
+     "Sensitivität der Preisentwicklungsraten der verbrauchsgeb. Kosten über die Annuitäten", Seite 16 */
+  .card { top: 92px; padding: 24px 24px 20px; }
+  .card-head { margin-bottom: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+       text-align: right; padding: 0 10px 9px; }
+  th:first-child { text-align: left; }
+  td { height: 44px; border-top: 1px solid var(--soft); padding: 0 10px; text-align: right;
+       font-variant-numeric: tabular-nums; font-weight: 500; color: var(--teal-2); white-space: nowrap; }
+  td:first-child { text-align: left; font-weight: 600; color: var(--teal); }
+  td.best { font-weight: 800; color: var(--teal); background: var(--soft); }
+  th.best { color: var(--teal); }
+  tr.base td { font-weight: 700; }
+  tr.base td:first-child { position: relative; }
+  .base-chip { font-size: 10.5px; font-weight: 700; color: var(--teal); background: #fff; border: 1px solid var(--line);
+               border-radius: 999px; padding: 1px 6px; margin-left: 6px; letter-spacing: .02em; }
+  td.swap { color: var(--pink); font-weight: 800; background: var(--pink-bg); }
+  .note { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 13px; font-weight: 600; color: var(--muted); }
+  .note i { width: 9px; height: 9px; border-radius: 50%; background: var(--pink); flex: none; }
+</style></head>
+<body>
+  <div class="left">
+    <div class="eyebrow">Sensitivitätsanalyse</div>
+    <h1 style="font-size:48px; text-wrap:balance">Von −40&nbsp;% bis +40&nbsp;% bleibt die Empfehlung <span class="hl">gleich.</span></h1>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title">Annuität je Stufe</div>
+      <div class="card-sub">Beispielbericht Bürogebäude</div>
+    </div>
+    <table>
+      <tr><th>Preisentw.</th><th class="best">WP mit PV</th><th>WP</th><th>Gas</th></tr>
+      <tr><td>−40&nbsp;%</td><td class="best">6&nbsp;244,89&nbsp;€</td><td class="swap">7&nbsp;930,16&nbsp;€</td><td class="swap">7&nbsp;771,66&nbsp;€</td></tr>
+      <tr><td>−20&nbsp;%</td><td class="best">6&nbsp;535,38&nbsp;€</td><td>8&nbsp;407,19&nbsp;€</td><td>8&nbsp;473,44&nbsp;€</td></tr>
+      <tr class="base"><td>0&nbsp;%<span class="base-chip">Annahme</span></td><td class="best">6&nbsp;873,09&nbsp;€</td><td>8&nbsp;961,79&nbsp;€</td><td>9&nbsp;289,33&nbsp;€</td></tr>
+      <tr><td>+20&nbsp;%</td><td class="best">7&nbsp;266,44&nbsp;€</td><td>9&nbsp;607,74&nbsp;€</td><td>10&nbsp;239,61&nbsp;€</td></tr>
+      <tr><td>+40&nbsp;%</td><td class="best">7&nbsp;725,34&nbsp;€</td><td>10&nbsp;361,35&nbsp;€</td><td>11&nbsp;348,28&nbsp;€</td></tr>
+    </table>
+    <div class="note"><i></i>Ab −30&nbsp;% ist Gas günstiger als die Wärmepumpe ohne PV.</div>
+  </div>
+
+  <img class="logo" src="assets/logo.svg" alt="Normdex">
+</body></html>

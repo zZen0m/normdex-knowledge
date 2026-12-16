@@ -20,7 +20,8 @@ Ein Post darf nicht auf den ersten Blick als KI-generiert erkennbar sein. Das is
 - Kurze Absätze, ein bis zwei Sätze, feed-typisches Layout mit Leerzeilen zwischen den Absätzen.
 - Emojis sind optional, kein Muss. Wenn verwendet, dann sparsam und nicht als Aufzählungssymbol-Ersatz.
 - Drei bis fünf Hashtags am Ende, mehr nicht.
-- **#normdex ist in jedem Post Pflicht.** Weitere Hashtags themenabhängig aus: #ÖNORM, #Wirtschaftlichkeitsberechnung, #Energieeffizienz, #Energieberatung, #Planungsbüro.
+- **#normdex ist in jedem Post Pflicht.** Weitere Hashtags themenabhängig aus: #ÖNORM, #Wirtschaftlichkeitsberechnung, #Energieeffizienz, #Gebäudetechnik, #Planungsbüro.
+- Kein #Energieberatung (seit 13.12.2026). Normdex bietet keine Beratung an, und der Hashtag kann so gelesen werden, als würde Normdex selbst beraten. Hashtags beschreiben auf LinkedIn eher den Absender, als dass sie Reichweite bringen, deshalb nur Hashtags, die zu Normdex passen.
 
 ## Design-Briefing für Begleitgrafik
 

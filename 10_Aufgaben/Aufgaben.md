@@ -36,7 +36,7 @@ Diese Datei ist die Übersicht. Detailinformationen stehen immer in der jeweilig
 
 ## Referenzdokumente
 
-- [[Normdex Fahrplan für Berechnungen und Lizenzen]] · Reihenfolge für die App **T052 → T057 → T034**. T058 bereitet die spätere Auswahl vor. T059 und T060 betreffen eigenständige Rechner.
+- [[Normdex Fahrplan für Berechnungen und Lizenzen]] · T052 lokal abgeschlossen. Als Nächstes **T057 → T034**. T058 bereitet die spätere Auswahl vor. T059 und T060 betreffen eigenständige Rechner.
 
 ## Offene Todos
 
@@ -49,11 +49,9 @@ Diese Datei ist die Übersicht. Detailinformationen stehen immer in der jeweilig
 | T059 | [[T059-projekt-mehrere-berechnungstypen]] | App / Architektur | offen |
 | T058 | [[T058-bedarf-weitere-rechner]] | Produkt / Österreich | offen |
 | T057 | [[T057-emissionen-wirtschaftlichkeit]] | App / Berechnung | offen |
-| T056 | [[T056-app-ux-gemeinsam-pruefen]] | App / UX-Review | offen |
+| T056 | [[T056-app-ux-gemeinsam-pruefen]] | App / UX-Review | in Arbeit |
 | T055 | [[T055-reichweite-planungsbueros-analysieren]] | Landingpage / Reichweite | offen |
 | T054 | [[T054-wirtschaftlichkeit-designsystem]]         | App / Wirtschaftlichkeitsberechnung / Frontend-Refactor | offen |
-| T053 | [[T053-wirtschaftlichkeit-bedienzustaende]]      | App / Wirtschaftlichkeitsberechnung / Eingabe | offen       |
-| T052 | [[T052-wirtschaftlichkeit-layout-skalierung]]    | App / Wirtschaftlichkeitsberechnung / Darstellung | offen   |
 | T049 | [[T049-google-marketing-kpis-verwaltungsportal]] | App / Admin / Verwaltungsportal / Marketing   | offen       |
 | T045 | [[T045-systemlogs-in-adminoberflaeche]]          | App / Admin / Verwaltungsportal / Diagnose    | offen       |
 | T041 | [[T041-referenzwerte-kostenkategorien-systeme]]  | App / Wirtschaftlichkeitsberechnung / Eingabe | offen       |
@@ -69,6 +67,8 @@ Die früheren Einzel-Todos `T003` bis `T011` wurden in [[T013-lizenzsystem-rollo
 
 | ID      | Todo                                                | Bereich                          | Abgeschlossen |
 | ------- | --------------------------------------------------- | -------------------------------- | ------------- |
+| T053    | [[T053-wirtschaftlichkeit-bedienzustaende]] | App / Wirtschaftlichkeitsberechnung / Eingabe | 2026-12-16 |
+| T052    | [[T052-wirtschaftlichkeit-layout-skalierung]] | App / Wirtschaftlichkeitsberechnung / Darstellung | 2026-12-16 |
 | T026    | [[T026-secret-rotation-und-history-cleanup]]     | App / Security / Infrastruktur   | 2026-08-08 |
 | T043    | [[T043-oenorm-seite-inhaltlicher-ausbau]]        | Landingpage / Marketing / SEO / Content | 2026-07-26 |
 | T042    | [[T042-seo-analyse-landingpage]]                 | Landingpage / Marketing / SEO    | 2026-07-26 |

@@ -1,5 +1,11 @@
 <!doctype html>
-<html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="assets/base.css"></head>
+<html lang="de"><head><meta charset="utf-8"><link rel="stylesheet" href="assets/base.css">
+<style>
+  /* Nur dieser Post: alter Wert durchgestrichen vor dem korrigierten Wert */
+  .old { font-variant-numeric: tabular-nums; font-size: 15px; font-weight: 600; color: var(--muted);
+         text-decoration: line-through; text-decoration-thickness: 2px; margin-right: 12px; }
+  .row.miss .old { color: #f08aa0; text-decoration-color: var(--pink); }
+</style></head>
 <body>
   <div class="left">
     <div class="eyebrow">ÖNORM M 7140 · Entsorgung</div>
@@ -29,9 +35,9 @@
     </div>
     <div class="row miss">
       <svg viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg>
-      <span class="label">Entsorgung<span class="tag">fehlt</span></span><span class="val">0 €</span>
+      <span class="label">Entsorgung<span class="tag">anteilig</span></span><span class="old">0 €</span><span class="val">6.400 €</span>
     </div>
-    <div class="sum"><span>Gesamtkosten</span><span class="val">286.000 €</span></div>
+    <div class="sum"><span>Gesamtkosten</span><span><span class="old">286.000 €</span><span class="val">292.400 €</span></span></div>
   </div>
 
   <img class="logo" src="assets/logo.svg" alt="Normdex">
